@@ -1,10 +1,21 @@
 {
- "date": "2026-12-13",
- "dateText": "13.12.2026",
+ "date": "2026-12-16",
+ "dateText": "16.12.2026",
  "sources": "Selver, Rimi, Barbora (Maxima), Coop ja Lidli nädalapakkumised",
  "items": {
   "hakkliha": {
    "selver": [
+    {
+     "name": "Perehakklihasegu, RAKVERE, 300g",
+     "price": 1.49,
+     "regular": 2.59,
+     "size": 300.0,
+     "loose": false,
+     "url": "https://www.selver.ee/perehakklihasegu-rakvere-300g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740003014920.jpg"
+    },
     {
      "name": "HULGI Delikatess seahakkliha 2tk, MAKS&MOORITS, 2 x 300g",
      "price": 4.3,
@@ -15,52 +26,30 @@
      "perPiece": false,
      "until": null,
      "image": "https://www.selver.ee/img/200/200/resize/2/1/210100001634.jpg"
-    },
-    {
-     "name": "Delikatess seahakkliha, MAKS&MOORITS, 300 g",
-     "price": 2.19,
-     "regular": 2.19,
-     "size": 300.0,
-     "loose": false,
-     "url": "https://www.selver.ee/delikatess-seahakkliha-maks-moorits-300-g",
-     "perPiece": false,
-     "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740171179841.jpg"
     }
    ],
    "rimi": [
     {
-     "name": "Hakklihasegu sealihast, jahut.Rimi Smart 350g",
-     "price": 1.35,
-     "regular": 1.35,
-     "size": 350.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/hakkliha/seahakkliha/hakklihasegu-sealihast-jahut-rimi-smart-350g/p/815631",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_815631_PCE_EE"
-    },
-    {
-     "name": "Delikatess seahakkliha M&M 300g",
-     "price": 1.89,
-     "regular": 2.75,
-     "size": 300.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/hakkliha/seahakkliha/delikatess-seahakkliha-m-m-300g/p/986458",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_986458_PCE_EE"
-    },
-    {
-     "name": "Seahakkliha Rimi 500g",
-     "price": 2.69,
-     "regular": 2.69,
+     "name": "Seahakkliha 500g",
+     "price": 1.99,
+     "regular": 3.55,
      "size": 500.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/hakkliha/seahakkliha/seahakkliha-rimi-500g/p/805675",
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/hakkliha/seahakkliha/seahakkliha-500g/p/901869",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_805675_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_901869_PCE_EE"
+    },
+    {
+     "name": "Penne hakklihakastmega 350g",
+     "price": 2.89,
+     "regular": 2.89,
+     "size": 350.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/valmistoit/jahutatud-valmistoit/penne-hakklihakastmega-350g/p/2000664",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_2000664_PCE_EE"
     }
    ],
    "barbora": [
@@ -150,26 +139,15 @@
    ],
    "rimi": [
     {
-     "name": "Broileri rinnafilee värske, A-klass Rimi 500g",
-     "price": 3.39,
-     "regular": 3.39,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/linnuliha/varske-kana-broiler/broileri-rinnafilee-varske-a-klass-rimi-500g/p/813046",
+     "name": "Broileri rinnafilee, värske Rimi, kg",
+     "price": 5.99,
+     "regular": 8.99,
+     "size": null,
+     "loose": true,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/linnuliha/varske-kana-broiler/broileri-rinnafilee-varske-rimi-kg/p/816271",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_813046_PCE_EE"
-    },
-    {
-     "name": "Br. rinnafil. sisetükk, värs., A-kl Rimi 400g",
-     "price": 4.65,
-     "regular": 4.65,
-     "size": 400.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/linnuliha/varske-kana-broiler/br-rinnafil-sisetukk-vars-a-kl-rimi-400g/p/809105",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_809105_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_816271_KGM_EE"
     }
    ],
    "barbora": [
@@ -209,6 +187,17 @@
      "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740046008276-1.png"
     },
     {
+     "name": "Kerge kanafileesült Linnamäe 330g",
+     "price": 3.99,
+     "regular": 3.99,
+     "size": 330.0,
+     "loose": false,
+     "url": "https://coophaapsalu.ee/toode/linnamae-kerge-kanafileesult-330g/",
+     "perPiece": false,
+     "until": null,
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2023/10/4740618007508.png"
+    },
+    {
      "name": "Broileri rinnafilee Rannamõisa 500g jahutatud",
      "price": 5.49,
      "regular": 5.49,
@@ -225,39 +214,28 @@
    "selver": [],
    "rimi": [
     {
-     "name": "Broileri poolkoivad Rimi 500g",
-     "price": 1.79,
-     "regular": 2.69,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/linnuliha/varske-kana-broiler/broileri-poolkoivad-rimi-500g/p/816924",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_816924_PCE_EE"
-    },
-    {
-     "name": "Broilerikoiva hakkliha Rimi 400g",
-     "price": 2.69,
-     "regular": 2.99,
-     "size": 400.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/hakkliha/kanahakkliha/broilerikoiva-hakkliha-rimi-400g/p/813989",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_813989_PCE_EE"
-    }
-   ],
-   "barbora": [
-    {
-     "name": "Broileri poolkoib kuumsuits. PORMET,kg",
+     "name": "Broileri poolkoib kuumsuits. Rimi Smart vp kg",
      "price": 3.99,
      "regular": 3.99,
      "size": null,
      "loose": true,
-     "url": "https://barbora.ee/p/broileri-poolkoib-kuumsuits-pormet-kg",
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sink-peekon-vinnutatud-lihatooted/sink-peekon/broileri-poolkoib-kuumsuits-rimi-smart-vp-kg/p/818274",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/4ede8aae-0eb3-4cab-a775-b9d9088726bd_s.png"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_818274_KGM_EE"
+    }
+   ],
+   "barbora": [
+    {
+     "name": "Jah.broil.poolkoib A-klass WELL DONE,kg",
+     "price": 3.69,
+     "regular": 3.69,
+     "size": null,
+     "loose": true,
+     "url": "https://barbora.ee/p/jah-broil-poolkoib-a-klass-well-done-kg",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/d41edb97-2e4e-4390-af99-2cfe7cb78a07_s.png"
     }
    ],
    "coop": [
@@ -290,39 +268,28 @@
    ],
    "rimi": [
     {
-     "name": "Sea kaelakarbonaad kondita, viil. Rimi 340g",
-     "price": 1.99,
-     "regular": 2.99,
-     "size": 340.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sealiha/varske-sealiha/sea-kaelakarbonaad-kondita-viil-rimi-340g/p/288361",
+     "name": "Sea kaelakarbonaad kondita vp kg",
+     "price": 4.49,
+     "regular": 6.99,
+     "size": null,
+     "loose": true,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sealiha/varske-sealiha/sea-kaelakarbonaad-kondita-vp-kg/p/811448",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_288361_PCE_EE"
-    },
-    {
-     "name": "Sea guljašš Rimi 390g",
-     "price": 2.39,
-     "regular": 2.39,
-     "size": 390.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sealiha/varske-sealiha/sea-guljass-rimi-390g/p/812478",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_812478_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_811448_KGM_EE"
     }
    ],
    "barbora": [
     {
-     "name": "Seakaelakarbonaad kondita WELL DONE,kg",
-     "price": 5.95,
-     "regular": 5.95,
+     "name": "Seaabaliha kamarata, kondita, kg",
+     "price": 2.79,
+     "regular": 5.99,
      "size": null,
      "loose": true,
-     "url": "https://barbora.ee/p/seakaelakarbonaad-kondita-well-done-kg",
+     "url": "https://barbora.ee/p/seaabaliha-kamarata-kondita-kg",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/48d559c0-cb39-4f2a-a24e-fe22ec74be4e_s.png"
+     "image": "https://cdn.barbora.ee/products/2b0b96ff-d4b0-423b-8b72-f5f4520af11d_s.png"
     }
    ],
    "coop": [
@@ -337,20 +304,33 @@
      "until": null,
      "image": "https://coophaapsalu.ee/wp-content/uploads/2025/03/23171212.png"
     }
+   ],
+   "lidl": [
+    {
+     "name": "Seakaelakarbonaad viilutatud",
+     "price": 4.79,
+     "regular": 5.99,
+     "size": 800.0,
+     "loose": false,
+     "url": "https://www.lidl.ee/p/seakaelakarbonaad-viilutatud/p11457582",
+     "perPiece": false,
+     "until": "2026-12-16",
+     "image": "https://www.lidl.ee/assets/gcp4b47acfd7a75462b8dc8f81ec260d509.png"
+    }
    ]
   },
   "suitsuliha": {
    "selver": [
     {
-     "name": "Verikäkk suitsulihaga, KARNI, 300 g",
-     "price": 1.19,
-     "regular": 1.79,
-     "size": 300.0,
-     "loose": false,
-     "url": "https://www.selver.ee/verikakk-suitsulihaga-karni-300-g",
+     "name": "Suitsukont, RANNAROOTSI, kg",
+     "price": 3.99,
+     "regular": 3.99,
+     "size": null,
+     "loose": true,
+     "url": "https://www.selver.ee/suitsukont-rannarootsi-kg",
      "perPiece": false,
      "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740579601111.jpg"
+     "image": "https://www.selver.ee/img/200/200/resize/2/7/2703416000005.jpg"
     }
    ],
    "rimi": [
@@ -409,19 +389,8 @@
    ],
    "rimi": [
     {
-     "name": "Peekonilõigud Maks&Moorits 400g",
-     "price": 3.49,
-     "regular": 3.49,
-     "size": 400.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sealiha/varske-sealiha/peekoniloigud-maks-moorits-400g/p/997021",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_997021_PCE_EE"
-    },
-    {
      "name": "Peekonilõigud Rakvere 380g",
-     "price": 3.59,
+     "price": 3.99,
      "regular": 3.99,
      "size": 380.0,
      "loose": false,
@@ -429,6 +398,28 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_979711_PCE_EE"
+    },
+    {
+     "name": "Peekon kuumsuits. viilutatud Rimi Smart 200g",
+     "price": 2.49,
+     "regular": 2.49,
+     "size": 200.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sink-peekon-vinnutatud-lihatooted/sink-peekon/peekon-kuumsuits-viilutatud-rimi-smart-200g/p/811378",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_811378_PCE_EE"
+    },
+    {
+     "name": "Toorsuitsupeekon ameerikapärane Rakvere 450g",
+     "price": 6.99,
+     "regular": 6.99,
+     "size": 450.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sink-peekon-vinnutatud-lihatooted/sink-peekon/toorsuitsupeekon-ameerikaparane-rakvere-450g/p/917598",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_917598_PCE_EE"
     }
    ],
    "barbora": [
@@ -485,28 +476,6 @@
    ],
    "rimi": [
     {
-     "name": "Pereviiner Rakvere 500g",
-     "price": 1.69,
-     "regular": 1.99,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/muud-lihatooted/viinerid-ja-sardellid/pereviiner-rakvere-500g/p/269202",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_269202_PCE_EE"
-    },
-    {
-     "name": "Suitsuviiner Maks&Moorits 300g",
-     "price": 1.75,
-     "regular": 1.75,
-     "size": 300.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/muud-lihatooted/viinerid-ja-sardellid/suitsuviiner-maks-moorits-300g/p/4004796",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4004796_PCE_EE"
-    },
-    {
      "name": "Pereviiner Rakvere 900g",
      "price": 3.55,
      "regular": 3.55,
@@ -516,6 +485,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_275830_PCE_EE"
+    },
+    {
+     "name": "Pereviiner Rakvere 500g",
+     "price": 1.99,
+     "regular": 1.99,
+     "size": 500.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/muud-lihatooted/viinerid-ja-sardellid/pereviiner-rakvere-500g/p/269202",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_269202_PCE_EE"
     }
    ],
    "barbora": [
@@ -575,6 +555,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://coophaapsalu.ee/wp-content/uploads/2021/06/4740171184937.png"
+    },
+    {
+     "name": "Pereviiner Rakvere 900g",
+     "price": 3.99,
+     "regular": 3.99,
+     "size": 900.0,
+     "loose": false,
+     "url": "https://coophaapsalu.ee/toode/pereviiner-900g/",
+     "perPiece": false,
+     "until": null,
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740003004020-1.png"
     }
    ]
   },
@@ -629,15 +620,15 @@
      "image": "https://cdn.barbora.ee/products/f3e11e91-84e7-4e46-a8ce-94e4a81af728_s.png"
     },
     {
-     "name": "Külm. tursafilee nahata BIMAR, 360g",
-     "price": 4.49,
-     "regular": 4.49,
-     "size": 360.0,
+     "name": "Külm. Arg. merluusifilee WELL DONE 400g",
+     "price": 4.59,
+     "regular": 4.59,
+     "size": 400.0,
      "loose": false,
-     "url": "https://barbora.ee/p/kulm-tursafilee-nahata-bimar-360-g",
+     "url": "https://barbora.ee/p/kulm-arg-merluusifilee-well-done-400-g",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/69c0dd27-2236-46dd-aaa6-dd648033b5d5_s.png"
+     "image": "https://cdn.barbora.ee/products/b4d1a3fe-9730-4799-a8f0-ce4de9c70ff4_s.png"
     },
     {
      "name": "Külm.merluusifilee nahata VICI, 640g",
@@ -692,32 +683,21 @@
    ],
    "rimi": [
     {
-     "name": "Atlandi lõhefilee luudeta ja Rimi 250g",
-     "price": 6.99,
-     "regular": 9.65,
-     "size": 250.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/varske-kala/lohe-forell/atlandi-lohefilee-luudeta-ja-rimi-250g/p/807654",
+     "name": "Jahutatud lõhefilee B-trim",
+     "price": 15.99,
+     "regular": 19.99,
+     "size": null,
+     "loose": true,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/varske-kala/lohe-forell/jahutatud-lohefilee-b-trim/p/901731",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_807654_PCE_EE"
-    },
-    {
-     "name": "Lõhefilee luudeta ja nahata Rimi 500g",
-     "price": 16.29,
-     "regular": 16.29,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/varske-kala/lohe-forell/lohefilee-luudeta-ja-nahata-rimi-500g/p/807669",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_807669_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_901731_KGM_EE"
     }
    ],
    "barbora": [
     {
      "name": "Lõhetükid omas mahlas WIDE OCEAN, 240g",
-     "price": 1.49,
+     "price": 1.99,
      "regular": 1.99,
      "size": 240.0,
      "loose": false,
@@ -727,20 +707,7 @@
      "image": "https://cdn.barbora.ee/products/e993d094-3727-4de2-8f50-6ce6b2882731_s.png"
     }
    ],
-   "coop": [],
-   "lidl": [
-    {
-     "name": "Lõhefilee nahaga",
-     "price": 13.49,
-     "regular": 19.99,
-     "size": 1000.0,
-     "loose": false,
-     "url": "https://www.lidl.ee/p/lohefilee-nahaga/p11461522",
-     "perPiece": false,
-     "until": "2026-12-13",
-     "image": "https://www.lidl.ee/assets/gcp7e145d676c654c049e7d0cc9c82f8932.png"
-    }
-   ]
+   "coop": []
   },
   "kalapulgad": {
    "selver": [
@@ -889,15 +856,15 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_814765_PCE_EE"
     },
     {
-     "name": "Pelmeenid Saaremaa külmutatud 600g",
-     "price": 2.79,
-     "regular": 3.59,
+     "name": "Pelmeenid pere Rakvere 600g",
+     "price": 2.29,
+     "regular": 2.29,
      "size": 600.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kulmutatud-toidukaubad/pelmeenid-ja-vareenikud/pelmeenid/pelmeenid-saaremaa-kulmutatud-600g/p/4008474",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kulmutatud-toidukaubad/pelmeenid-ja-vareenikud/pelmeenid/pelmeenid-pere-rakvere-600g/p/4008517",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4008474_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4008517_PCE_EE"
     }
    ],
    "barbora": [
@@ -1020,15 +987,15 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_202762_PCE_EE"
     },
     {
-     "name": "Piim Farmi 2,5% 1,5l pure",
-     "price": 1.29,
-     "regular": 1.59,
+     "name": "Piim Alma 2,5% 1,5l",
+     "price": 1.39,
+     "regular": 1.39,
      "size": 1500.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/piimad/piim/piim-farmi-2-5-1-5l-pure/p/4008876",
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/piimad/piim/piim-alma-2-5-1-5l/p/200280",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4008876_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_200280_PCE_EE"
     }
    ],
    "barbora": [
@@ -1106,7 +1073,7 @@
    "selver": [
     {
      "name": "Hapukoor 20% kile, FARMI, 500 g",
-     "price": 1.69,
+     "price": 1.29,
      "regular": 1.69,
      "size": 500.0,
      "loose": false,
@@ -1151,15 +1118,15 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_200262_PCE_EE"
     },
     {
-     "name": "Hapukoor Alma 20% 500g",
-     "price": 1.29,
-     "regular": 1.89,
+     "name": "Hapukoor Rimi 20% 500g",
+     "price": 1.39,
+     "regular": 1.39,
      "size": 500.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/koored/hapukoor/hapukoor-alma-20-500g/p/200279",
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/koored/hapukoor/hapukoor-rimi-20-500g/p/811231",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_200279_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_811231_PCE_EE"
     }
    ],
    "barbora": [
@@ -1176,7 +1143,7 @@
     },
     {
      "name": "Hapukoor ALMA 20% 250g",
-     "price": 1.19,
+     "price": 0.99,
      "regular": 1.19,
      "size": 250.0,
      "loose": false,
@@ -1338,15 +1305,15 @@
    ],
    "barbora": [
     {
-     "name": "Kohvikoor TERE 10%, 380ml",
-     "price": 0.89,
-     "regular": 1.25,
-     "size": 380.0,
+     "name": "Rõõsk koor FARM MILK UHT 10%, 500ml",
+     "price": 1.19,
+     "regular": 1.19,
+     "size": 500.0,
      "loose": false,
-     "url": "https://barbora.ee/p/kohvikoor-tere-10-proc-380-ml",
+     "url": "https://barbora.ee/p/kohvikoor-farm-milk-uht-10-proc-500-ml",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/60140349-c1f1-434c-b011-226425e0222e_s.png"
+     "image": "https://cdn.barbora.ee/products/cb5b996c-57ac-4c11-bbde-90e445c88e6b_s.png"
     },
     {
      "name": "Kohvikoor ALMA 10% 200ml PP",
@@ -1358,17 +1325,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://cdn.barbora.ee/products/5c64feae-dcdd-42fd-a4f1-6a4cac218e3f_s.png"
-    },
-    {
-     "name": "Rõõsk koor FARM MILK UHT 10%, 500ml",
-     "price": 1.19,
-     "regular": 1.19,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/kohvikoor-farm-milk-uht-10-proc-500-ml",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/cb5b996c-57ac-4c11-bbde-90e445c88e6b_s.png"
     }
    ],
    "coop": [
@@ -1475,6 +1431,17 @@
   "void": {
    "selver": [
     {
+     "name": "Võru või 82%, VALIO, 200 g",
+     "price": 1.49,
+     "regular": 2.39,
+     "size": 200.0,
+     "loose": false,
+     "url": "https://www.selver.ee/voru-voi-82-valio-200-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740553699783.jpg"
+    },
+    {
      "name": "Eesti või, SELVER, 150 g",
      "price": 1.19,
      "regular": 1.19,
@@ -1486,15 +1453,15 @@
      "image": "https://www.selver.ee/img/200/200/resize/4/7/4740581001879.jpg"
     },
     {
-     "name": "Või 82%, TERE, 200 g",
-     "price": 1.59,
-     "regular": 2.59,
-     "size": 200.0,
+     "name": "Või 82%, EPIIM, 250 g",
+     "price": 3.29,
+     "regular": 3.29,
+     "size": 250.0,
      "loose": false,
-     "url": "https://www.selver.ee/voi-82-tere-200-g",
+     "url": "https://www.selver.ee/voi-82-epiim-250-g",
      "perPiece": false,
      "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740036005551.jpg"
+     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740142001133.jpg"
     }
    ],
    "rimi": [
@@ -1519,6 +1486,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_923076_PCE_EE"
+    },
+    {
+     "name": "Või Rimi 82% 200g",
+     "price": 1.19,
+     "regular": 1.99,
+     "size": 200.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/void-ja-margariinid/voi/voi-rimi-82-200g/p/817284",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_817284_PCE_EE"
     }
    ],
    "barbora": [
@@ -1534,15 +1512,15 @@
      "image": "https://cdn.barbora.ee/products/f28e3d59-8af8-46b3-ab7c-044f487e3868_s.png"
     },
     {
-     "name": "Või WELL DONE 82%, 170g",
-     "price": 1.19,
-     "regular": 1.19,
-     "size": 170.0,
+     "name": "Või TERE 82%, 200g",
+     "price": 1.39,
+     "regular": 2.49,
+     "size": 200.0,
      "loose": false,
-     "url": "https://barbora.ee/p/voi-well-done-82-proc-170-g",
+     "url": "https://barbora.ee/p/voi-tere-82-proc-200-g",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/c1fedf32-2005-4453-91a1-dfb4aea187a0_s.png"
+     "image": "https://cdn.barbora.ee/products/70c08857-bbc4-4d3a-b244-99f991fef2b5_s.png"
     }
    ],
    "coop": [
@@ -1579,33 +1557,20 @@
      "until": null,
      "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740142001133.png"
     }
-   ],
-   "lidl": [
-    {
-     "name": "Pilos Või 82%",
-     "price": 0.79,
-     "regular": 0.79,
-     "size": 170.0,
-     "loose": false,
-     "url": "https://www.lidl.ee/p/pilos-voi-82/p11462903",
-     "perPiece": false,
-     "until": "2026-12-13",
-     "image": "https://www.lidl.ee/assets/gcpf5f571df39c044a491246ba6d192c373.png"
-    }
    ]
   },
   "juust": {
    "selver": [
     {
-     "name": "Eesti Juust täispiimast viilud, ESTOVER, 450 g",
-     "price": 2.99,
-     "regular": 6.09,
-     "size": 450.0,
+     "name": "Juust Gouda viilutatud, EPIIM, 400 g",
+     "price": 2.59,
+     "regular": 4.99,
+     "size": 400.0,
      "loose": false,
-     "url": "https://www.selver.ee/eesti-juust-taispiimast-viilud-estover-450-g",
+     "url": "https://www.selver.ee/juust-gouda-viilutatud-epiim-400-g",
      "perPiece": false,
      "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740572005244.jpg"
+     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740142005384.jpg"
     },
     {
      "name": "Riivjuust light, EPIIM, 250 g",
@@ -1619,39 +1584,39 @@
      "image": "https://www.selver.ee/img/200/200/resize/4/7/4740142005353.jpg"
     },
     {
-     "name": "HULGI Eesti juust viilud 2tk, EPIIM, 2 x 300g",
-     "price": 4.5,
-     "regular": 4.98,
-     "size": 600.0,
+     "name": "Eesti Juust täispiimast viilud, ESTOVER, 450 g",
+     "price": 2.99,
+     "regular": 6.09,
+     "size": 450.0,
      "loose": false,
-     "url": "https://www.selver.ee/hulgi-eesti-juust-viilud-2tk-epiim-2-x-300g",
+     "url": "https://www.selver.ee/eesti-juust-taispiimast-viilud-estover-450-g",
      "perPiece": false,
      "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/0/2/0210300002479.jpg"
+     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740572005244.jpg"
     }
    ],
    "rimi": [
     {
-     "name": "Riivjuust MO Saaremaa 400g",
-     "price": 2.89,
-     "regular": 3.69,
-     "size": 400.0,
+     "name": "Juust Saaremaa viilutatud MO Saaremaa 450g",
+     "price": 2.69,
+     "regular": 4.59,
+     "size": 450.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/riivitud-juustud/riivjuust-mo-saaremaa-400g/p/985411",
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/viilutatud-juust/juust-saaremaa-viilutatud-mo-saaremaa-450g/p/995614",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_985411_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_995614_PCE_EE"
     },
     {
-     "name": "Juust Edam Epiim 350g",
-     "price": 2.69,
-     "regular": 3.49,
-     "size": 350.0,
+     "name": "Riivjuust Eesti Estover 25,2% 200g",
+     "price": 1.49,
+     "regular": 2.39,
+     "size": 200.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/tukijuustud/juust-edam-epiim-350g/p/996228",
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/riivitud-juustud/riivjuust-eesti-estover-25-2-200g/p/266460",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_996228_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_266460_PCE_EE"
     },
     {
      "name": "Juust Hiirte viil. Estover 25,5% 500g",
@@ -1763,28 +1728,39 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_973858_PCE_EE"
     },
     {
-     "name": "Kohupiim Tere 5% 200g",
-     "price": 1.09,
-     "regular": 1.09,
+     "name": "Kohupiim lahja Alma 200g",
+     "price": 0.89,
+     "regular": 1.19,
      "size": 200.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/kohupiim-kodujuust/kohupiimad/kohupiim-tere-5-200g/p/265507",
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/kohupiim-kodujuust/kohupiimad/kohupiim-lahja-alma-200g/p/981671",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_265507_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_981671_PCE_EE"
     }
    ],
    "barbora": [
     {
-     "name": "Kohupiimap.TERE sidr.-laimi lakt.v.,300g",
-     "price": 0.99,
-     "regular": 1.59,
-     "size": 300.0,
+     "name": "Kohupiim FARMI 5%, 200g",
+     "price": 0.79,
+     "regular": 1.29,
+     "size": 200.0,
      "loose": false,
-     "url": "https://barbora.ee/p/kohupiimap-tere-sidr-laimi-lakt-v-300-g",
+     "url": "https://barbora.ee/p/kohupiim-farmi-5-proc-200-g",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/1ea5b530-8e6b-41b0-bb75-7523ed82a595_s.png"
+     "image": "https://cdn.barbora.ee/products/51b50b6d-022c-4102-83b3-ac2142212714_s.png"
+    },
+    {
+     "name": "Kohupiim WELL DONE 0.5% 180g",
+     "price": 0.89,
+     "regular": 0.89,
+     "size": 180.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/kohupiim-well-done-0-5-proc-180-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/0c6c45b5-ba15-4674-a3af-3ba4fac27c81_s.png"
     },
     {
      "name": "Kohupiim FARM MILK 0,2%, 250g",
@@ -1796,17 +1772,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://cdn.barbora.ee/products/e84f0e21-7b35-48a7-a810-c0ac6661a5dc_s.png"
-    },
-    {
-     "name": "Pehme kohupiim MO SAAREMAA 5%, 500g",
-     "price": 2.49,
-     "regular": 2.49,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/pehme-kohupiim-mo-saaremaa-5-proc-500-g",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/1334f3d3-4471-4119-b7d8-219253beb129_s.png"
     }
    ],
    "coop": [
@@ -1831,19 +1796,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://coophaapsalu.ee/wp-content/uploads/2021/01/4740153101129-1.png"
-    }
-   ],
-   "lidl": [
-    {
-     "name": "Pilos Kohupiim 9%",
-     "price": 3.59,
-     "regular": 4.88,
-     "size": 1000.0,
-     "loose": false,
-     "url": "https://www.lidl.ee/p/pilos-kohupiim-9/p11455339",
-     "perPiece": false,
-     "until": "2026-12-13",
-     "image": "https://www.lidl.ee/assets/gcp13f49010a2aa4f9fb083330dfbdbd4e5.png"
     }
    ]
   },
@@ -1897,7 +1849,7 @@
     },
     {
      "name": "Kreeka jogurt maitsestamata Rimi 400g",
-     "price": 1.05,
+     "price": 0.89,
      "regular": 1.05,
      "size": 400.0,
      "loose": false,
@@ -2033,15 +1985,15 @@
    ],
    "lidl": [
     {
-     "name": "Kanamunad",
-     "price": 1.79,
-     "regular": 1.79,
-     "size": 10.0,
+     "name": "Pruunid õrrekanade munad",
+     "price": 2.69,
+     "regular": 2.69,
+     "size": 18.0,
      "loose": false,
-     "url": "https://www.lidl.ee/p/kanamunad/p11314475",
+     "url": "https://www.lidl.ee/p/pruunid-orrekanade-munad/p11477081",
      "perPiece": false,
-     "until": "2026-12-13",
-     "image": "https://www.lidl.ee/assets/gcp6b026a1758a5497eb1b64fb979bf1427.png"
+     "until": "2026-12-20",
+     "image": "https://www.lidl.ee/assets/gcpc5777afecddc486f86ce3389f0da3b61.png"
     }
    ]
   },
@@ -2094,15 +2046,15 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_281671_PCE_EE"
     },
     {
-     "name": "Peenleib Pealinna Eesti Pagar 490g",
-     "price": 0.99,
-     "regular": 1.29,
-     "size": 490.0,
+     "name": "Rukkileib Kodukandi Eesti Pagar 390g",
+     "price": 0.8,
+     "regular": 1.09,
+     "size": 390.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/leivad-saiad-kondiitritooted/leivad-saiad-sepikud/leib/peenleib-pealinna-eesti-pagar-490g/p/206532",
+     "url": "https://www.rimi.ee/epood/ee/tooted/leivad-saiad-kondiitritooted/leivad-saiad-sepikud/leib/rukkileib-kodukandi-eesti-pagar-390g/p/205906",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_206532_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_205906_PCE_EE"
     },
     {
      "name": "Täist.rukkileib pärmita Eesti Pagar 730g",
@@ -2142,6 +2094,17 @@
    ],
    "coop": [
     {
+     "name": "Rehe rukkileib vormileib 600g Eesti Pagar",
+     "price": 0.65,
+     "regular": 0.65,
+     "size": 600.0,
+     "loose": false,
+     "url": "https://coophaapsalu.ee/toode/rehe-rukkileib-600g/",
+     "perPiece": false,
+     "until": null,
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740086008069.jpg"
+    },
+    {
      "name": "Peenleib Coop 490g viil",
      "price": 0.79,
      "regular": 0.79,
@@ -2151,28 +2114,19 @@
      "perPiece": false,
      "until": null,
      "image": "https://coophaapsalu.ee/wp-content/uploads/2020/09/4740660009789.png"
-    },
+    }
+   ],
+   "lidl": [
     {
-     "name": "Rukkipala 6tk 330g Leibur",
-     "price": 0.84,
-     "regular": 0.84,
-     "size": 330.0,
+     "name": "Tume leib, viilutatud",
+     "price": 0.55,
+     "regular": 0.69,
+     "size": 375.0,
      "loose": false,
-     "url": "https://coophaapsalu.ee/toode/rukkipala-330g/",
+     "url": "https://www.lidl.ee/p/tume-leib-viilutatud/p11592744",
      "perPiece": false,
-     "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740072130514.png"
-    },
-    {
-     "name": "Vormileib Coop 600g viil",
-     "price": 0.99,
-     "regular": 0.99,
-     "size": 600.0,
-     "loose": false,
-     "url": "https://coophaapsalu.ee/toode/vormileib-coop-600g/",
-     "perPiece": false,
-     "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740660009765.jpg"
+     "until": "2026-12-20",
+     "image": "https://www.lidl.ee/assets/gcp5645591ac1e449ecb338df12eaecefad.png"
     }
    ]
   },
@@ -2279,7 +2233,7 @@
    "rimi": [
     {
      "name": "Riivsai Rimi 400g",
-     "price": 0.99,
+     "price": 1.29,
      "regular": 1.29,
      "size": 400.0,
      "loose": false,
@@ -2595,8 +2549,8 @@
     },
     {
      "name": "Müsli seemnete-pähk. Salling Eko öko 450g",
-     "price": 2.29,
-     "regular": 2.29,
+     "price": 2.89,
+     "regular": 2.89,
      "size": 450.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/helbed-hommikusoogihelbed-musli/musli/musli-seemnete-pahk-salling-eko-oko-450g/p/816828",
@@ -3138,15 +3092,15 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_816162_PCE_EE"
     },
     {
-     "name": "Nisujahu Rimi, tüüp 550C 900g",
-     "price": 0.68,
-     "regular": 0.85,
-     "size": 900.0,
+     "name": "Nisujahu T-405 Kalew 1kg",
+     "price": 0.89,
+     "regular": 1.25,
+     "size": 1000.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/jahu-ja-jahusegud/nisujahu/nisujahu-rimi-tuup-550c-900g/p/816577",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/jahu-ja-jahusegud/nisujahu/nisujahu-t-405-kalew-1kg/p/103334",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_816577_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_103334_PCE_EE"
     }
    ],
    "barbora": [
@@ -3399,15 +3353,15 @@
    ],
    "rimi": [
     {
-     "name": "Punased läätsed, koorimata Rimi 400g",
-     "price": 1.25,
-     "regular": 1.25,
+     "name": "Punased läätsed, poolitatud Rimi 400g",
+     "price": 1.19,
+     "regular": 1.35,
      "size": 400.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/teraviljad-ja-kaunviljad/laatsed/punased-laatsed-koorimata-rimi-400g/p/816266",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/teraviljad-ja-kaunviljad/laatsed/punased-laatsed-poolitatud-rimi-400g/p/816261",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_816266_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_816261_PCE_EE"
     }
    ],
    "barbora": [],
@@ -3475,7 +3429,7 @@
     },
     {
      "name": "Keedetud kikerherned Rimi 250g",
-     "price": 0.99,
+     "price": 1.29,
      "regular": 1.29,
      "size": 250.0,
      "loose": false,
@@ -3536,6 +3490,17 @@
   },
   "nuudlid": {
    "selver": [
+    {
+     "name": "Munanuudlid, THAI CHOICE, 500g",
+     "price": 2.69,
+     "regular": 3.09,
+     "size": 500.0,
+     "loose": false,
+     "url": "https://www.selver.ee/munanuudlid-thai-choice-500g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://www.selver.ee/img/200/200/resize/4/7/4747004000273.jpg"
+    },
     {
      "name": "Munanuudlid, ADÜ, 250 g",
      "price": 1.68,
@@ -3618,8 +3583,8 @@
    "barbora": [
     {
      "name": "Suhkur EXTRA LINE 1kg",
-     "price": 0.69,
-     "regular": 0.69,
+     "price": 0.75,
+     "regular": 0.75,
      "size": 1000.0,
      "loose": false,
      "url": "https://barbora.ee/p/suhkur-extra-line-1-kg",
@@ -3650,19 +3615,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4770074000010.png"
-    }
-   ],
-   "lidl": [
-    {
-     "name": "Valge suhkur",
-     "price": 0.59,
-     "regular": 0.59,
-     "size": 1000.0,
-     "loose": false,
-     "url": "https://www.lidl.ee/p/valge-suhkur/p11461764",
-     "perPiece": false,
-     "until": "2026-12-20",
-     "image": "https://www.lidl.ee/assets/gcpfd617090b8154b6ab2e0c032b01091c7.png"
     }
    ]
   },
@@ -3715,26 +3667,26 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1021695_PCE_EE"
     },
     {
-     "name": "Mahe maasikamoos Salling Eko 275g",
-     "price": 3.99,
-     "regular": 3.99,
-     "size": 275.0,
+     "name": "Maasikamoos Rimi ilma suhkruta 240 g",
+     "price": 3.39,
+     "regular": 3.39,
+     "size": 240.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/magusad-hoidised/moos-ja-marmelaad/mahe-maasikamoos-salling-eko-275g/p/818508",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/eritoitumine/suhkruvabad-tooted/maasikamoos-rimi-ilma-suhkruta-240-g/p/818942",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_818508_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_818942_PCE_EE"
     },
     {
-     "name": "Aprikoosi ekstra džemm Rimi 450g",
-     "price": 2.99,
-     "regular": 2.99,
-     "size": 450.0,
+     "name": "Maasikamoos Põltsamaa 600g",
+     "price": 4.49,
+     "regular": 4.49,
+     "size": 600.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/magusad-hoidised/moos-ja-marmelaad/aprikoosi-ekstra-dzemm-rimi-450g/p/803226",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/magusad-hoidised/moos-ja-marmelaad/maasikamoos-poltsamaa-600g/p/193103",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_803226_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_193103_PCE_EE"
     }
    ],
    "barbora": [
@@ -3922,15 +3874,15 @@
    ],
    "rimi": [
     {
-     "name": "Tomatipasta 100% Rimi 270g",
-     "price": 1.39,
-     "regular": 1.79,
-     "size": 270.0,
+     "name": "Tomatipasta Rimi 100% 500g",
+     "price": 1.99,
+     "regular": 2.69,
+     "size": 500.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/kastmed-kokkamiseks/tomatipasta-100-rimi-270g/p/804849",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/kastmed-kokkamiseks/tomatipasta-rimi-100-500g/p/804841",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_804849_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_804841_PCE_EE"
     },
     {
      "name": "Tomatipasta Pomi 200g",
@@ -3942,17 +3894,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_103170_PCE_EE"
-    },
-    {
-     "name": "Tomatipasta Rimi 100% 500g",
-     "price": 2.69,
-     "regular": 2.69,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/kastmed-kokkamiseks/tomatipasta-rimi-100-500g/p/804841",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_804841_PCE_EE"
     }
    ],
    "barbora": [
@@ -4358,28 +4299,6 @@
    ],
    "rimi": [
     {
-     "name": "Ketšup originaal Baltika 500g",
-     "price": 1.89,
-     "regular": 2.39,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/tomatiketsup/ketsup-originaal-baltika-500g/p/1017842",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1017842_PCE_EE"
-    },
-    {
-     "name": "Ketšup Salvest 360g",
-     "price": 2.25,
-     "regular": 2.25,
-     "size": 360.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/tomatiketsup/ketsup-salvest-360g/p/1004636",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1004636_PCE_EE"
-    },
-    {
      "name": "Tomatiketšup Felix 1kg",
      "price": 3.79,
      "regular": 3.79,
@@ -4389,6 +4308,28 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_174576_PCE_EE"
+    },
+    {
+     "name": "Tomatiketšup Felix 500g",
+     "price": 2.19,
+     "regular": 2.89,
+     "size": 500.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/tomatiketsup/tomatiketsup-felix-500g/p/174571",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_174571_PCE_EE"
+    },
+    {
+     "name": "Tomatiketšup Felix 1,25kg",
+     "price": 4.89,
+     "regular": 4.89,
+     "size": 1250.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/tomatiketsup/tomatiketsup-felix-1-25kg/p/175033",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_175033_PCE_EE"
     }
    ],
    "barbora": [
@@ -4500,15 +4441,15 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_809998_PCE_EE"
     },
     {
-     "name": "Majonees Provansaal Tarplan 380g",
-     "price": 1.39,
-     "regular": 1.79,
-     "size": 380.0,
+     "name": "Majonees Provansaal Tarplan 430g",
+     "price": 1.99,
+     "regular": 1.99,
+     "size": 430.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/kastmed-majonees/majonees/majonees-provansaal-tarplan-380g/p/4005017",
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/kastmed-majonees/majonees/majonees-provansaal-tarplan-430g/p/200645",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4005017_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_200645_PCE_EE"
     },
     {
      "name": "Majonees provansaal Rimi 67% 1kg",
@@ -4524,8 +4465,30 @@
    ],
    "barbora": [
     {
+     "name": "Majonees FELIX Kerge, 870g",
+     "price": 3.25,
+     "regular": 3.25,
+     "size": 870.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/majonees-felix-kerge-870-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/b3112269-7f73-464f-bb07-84501f8cc5f0_s.png"
+    },
+    {
+     "name": "Majonees WELL DONE Classic 73%,390g",
+     "price": 1.49,
+     "regular": 1.49,
+     "size": 390.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/majonees-well-done-classic-73-proc-390-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/911f443c-842d-44c6-95dc-fd8b62c11b5e_s.png"
+    },
+    {
      "name": "Majonees TARPLAN Provansaal 50%, 900g",
-     "price": 2.96,
+     "price": 3.95,
      "regular": 3.95,
      "size": 900.0,
      "loose": false,
@@ -4533,17 +4496,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://cdn.barbora.ee/products/602fa87e-fa4e-43d6-9436-eeb7b7308ce6_s.png"
-    },
-    {
-     "name": "Majonees TARPLAN Provansaal 50%430g tops",
-     "price": 1.42,
-     "regular": 1.89,
-     "size": 430.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/majonees-tarplan-provansaal-50-proc-430-g-tops",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/cb5880a8-1c60-4736-8120-83d94c6f9483_s.png"
     }
    ],
    "coop": [
@@ -4560,8 +4512,8 @@
     },
     {
      "name": "Majonees Provansaal Tarplan 430g",
-     "price": 1.89,
-     "regular": 1.89,
+     "price": 1.95,
+     "regular": 1.95,
      "size": 430.0,
      "loose": false,
      "url": "https://coophaapsalu.ee/toode/majonees-provansaal-430g/",
@@ -4609,17 +4561,6 @@
    ],
    "rimi": [
     {
-     "name": "Marineeritud kornišonid Rimi 1650g/900g",
-     "price": 4.59,
-     "regular": 4.59,
-     "size": 900.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/kurgid/marineeritud-kornisonid-rimi-1650g-900g/p/812088",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_812088_PCE_EE"
-    },
-    {
      "name": "Hapukurk Salvest 675g",
      "price": 3.49,
      "regular": 3.49,
@@ -4629,6 +4570,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1022503_PCE_EE"
+    },
+    {
+     "name": "Kurgid marineeritud 2-5cm Rimi 670g/370g",
+     "price": 1.99,
+     "regular": 1.99,
+     "size": 370.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/kurgid/kurgid-marineeritud-2-5cm-rimi-670g-370g/p/802446",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_802446_PCE_EE"
     }
    ],
    "barbora": [
@@ -4891,8 +4843,8 @@
    "rimi": [
     {
      "name": "Kultuurjõhvikad kiirkülmutatud Rimi 400g",
-     "price": 2.49,
-     "regular": 2.49,
+     "price": 2.99,
+     "regular": 2.99,
      "size": 400.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/kulmutatud-toidukaubad/kulmutatud-koogiviljad-marjad/kulmutatud-marjad/kultuurjohvikad-kiirkulmutatud-rimi-400g/p/815689",
@@ -5032,8 +4984,8 @@
    "rimi": [
     {
      "name": "Porgand pestud, kg Eesti",
-     "price": 0.42,
-     "regular": 0.42,
+     "price": 0.41,
+     "regular": 0.41,
      "size": null,
      "loose": true,
      "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/porgand/porgand-pestud-kg-eesti/p/276076",
@@ -5067,27 +5019,14 @@
      "until": null,
      "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/23009573.jpg"
     }
-   ],
-   "lidl": [
-    {
-     "name": "Porgand",
-     "price": 0.29,
-     "regular": 0.29,
-     "size": 1000.0,
-     "loose": false,
-     "url": "https://www.lidl.ee/p/porgand/p11151140",
-     "perPiece": false,
-     "until": "2026-12-13",
-     "image": "https://www.lidl.ee/assets/gcpbaf12e5a33084d0a9bbd26c8e0a94c1d.png"
-    }
    ]
   },
   "sibul": {
    "selver": [
     {
      "name": "Mugulsibul, kg",
-     "price": 0.49,
-     "regular": 0.49,
+     "price": 0.39,
+     "regular": 0.39,
      "size": null,
      "loose": true,
      "url": "https://www.selver.ee/mugulsibul-kg",
@@ -5099,8 +5038,8 @@
    "rimi": [
     {
      "name": "Sibul, 50/70 mm, kg",
-     "price": 0.43,
-     "regular": 0.43,
+     "price": 0.45,
+     "regular": 0.45,
      "size": null,
      "loose": true,
      "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/sibulkoogiviljad/sibul-50-70-mm-kg/p/278770",
@@ -5194,8 +5133,8 @@
    "selver": [
     {
      "name": "Peakapsas, kg",
-     "price": 0.59,
-     "regular": 0.59,
+     "price": 0.35,
+     "regular": 0.35,
      "size": null,
      "loose": true,
      "url": "https://www.selver.ee/peakapsas-kg",
@@ -5258,19 +5197,19 @@
      "image": "https://www.selver.ee/img/200/200/resize/4/7/4740426000203.jpg"
     },
     {
-     "name": "Hapukapsas porgandiga ämbris, SAAREMAA, 900 g",
-     "price": 1.99,
-     "regular": 2.69,
+     "name": "Hapukapsas porgandiga, KADARBIKU KÖÖGIVILI, 900 g",
+     "price": 2.49,
+     "regular": 2.49,
      "size": 900.0,
      "loose": false,
-     "url": "https://www.selver.ee/hapukapsas-porgandiga-ambris-saaremaa-900-g",
+     "url": "https://www.selver.ee/hapukapsas-porgandiga-kadarbiku-koogivili-900-g",
      "perPiece": false,
      "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/4/7/4741150000088.jpg"
+     "image": "https://www.selver.ee/img/200/200/resize/4/7/4742368000969.jpg"
     },
     {
      "name": "Hapukapsas porgandiga, SAAREMAA, 1,8 kg",
-     "price": 4.99,
+     "price": 3.99,
      "regular": 4.99,
      "size": 1800.0,
      "loose": false,
@@ -5282,30 +5221,8 @@
    ],
    "rimi": [
     {
-     "name": "Hapukapsas Kadarbiku 900g",
-     "price": 1.49,
-     "regular": 2.45,
-     "size": 900.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/toodeldud-puu--ja-koogiviljad/hapukapsas-kadarbiku-900g/p/4004631",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4004631_PCE_EE"
-    },
-    {
-     "name": "Hapukapsas porgandiga Rimi 800g",
-     "price": 2.59,
-     "regular": 2.59,
-     "size": 800.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/toodeldud-puu--ja-koogiviljad/hapukapsas-porgandiga-rimi-800g/p/816010",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_816010_PCE_EE"
-    },
-    {
      "name": "Hapukapsas porgandiga Jaagumäe 1kg",
-     "price": 1.99,
+     "price": 1.29,
      "regular": 1.99,
      "size": 1000.0,
      "loose": false,
@@ -5313,9 +5230,31 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4012953_PCE_EE"
+    },
+    {
+     "name": "Hapukapsas Kadarbiku 900g",
+     "price": 2.45,
+     "regular": 2.45,
+     "size": 900.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/toodeldud-puu--ja-koogiviljad/hapukapsas-kadarbiku-900g/p/4004631",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4004631_PCE_EE"
     }
    ],
    "barbora": [
+    {
+     "name": "Hapukapsas porgandiga EESTI AND, 800g",
+     "price": 1.99,
+     "regular": 2.55,
+     "size": 800.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/hapukapsas-porgandiga-eesti-and-800-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/4e1b9e0e-5da5-4cbd-a35d-d3e920e2720e_s.png"
+    },
     {
      "name": "Hapukapsas pakitud KADARBIKU, 900g",
      "price": 2.45,
@@ -5326,30 +5265,30 @@
      "perPiece": false,
      "until": null,
      "image": "https://cdn.barbora.ee/products/d6223d3b-9037-417e-b430-e2f9bc8ce4fc_s.png"
-    },
-    {
-     "name": "Hapukapsas porgandiga EESTI AND, 800g",
-     "price": 2.55,
-     "regular": 2.55,
-     "size": 800.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/hapukapsas-porgandiga-eesti-and-800-g",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/4e1b9e0e-5da5-4cbd-a35d-d3e920e2720e_s.png"
     }
    ],
    "coop": [
     {
-     "name": "Hapukapsas porgandiga Hüva 1kg",
-     "price": 1.89,
-     "regular": 1.89,
-     "size": 1000.0,
+     "name": "Hapukapsas porgandita 800g Hommiku talu",
+     "price": 1.99,
+     "regular": 1.99,
+     "size": 800.0,
      "loose": false,
-     "url": "https://coophaapsalu.ee/toode/hapukapsas-huva-1kg/",
+     "url": "https://coophaapsalu.ee/toode/hapukapsas-porgandita-800g-verevi-food/",
      "perPiece": false,
      "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740660009598.jpg"
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2026/02/4745011037350.png"
+    },
+    {
+     "name": "Hapukapsas porgandiga 500g pakitud",
+     "price": 1.79,
+     "regular": 1.79,
+     "size": 500.0,
+     "loose": false,
+     "url": "https://coophaapsalu.ee/toode/hapukapsas-500g/",
+     "perPiece": false,
+     "until": null,
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740175000233.jpg"
     },
     {
      "name": "Hapukapsas porgandiga 900g",
@@ -5435,7 +5374,7 @@
    "rimi": [
     {
      "name": "Kurk RIMI 300g",
-     "price": 0.79,
+     "price": 1.19,
      "regular": 1.19,
      "size": 300.0,
      "loose": false,
@@ -5448,7 +5387,7 @@
    "barbora": [
     {
      "name": "Kurk pikk, kiles, kg",
-     "price": 3.95,
+     "price": 2.59,
      "regular": 3.95,
      "size": null,
      "loose": true,
@@ -5460,15 +5399,15 @@
    ],
    "coop": [
     {
-     "name": "Kurk import kg kiles",
-     "price": 2.99,
-     "regular": 2.99,
+     "name": "Kurk kiles kg",
+     "price": 3.49,
+     "regular": 3.49,
      "size": null,
      "loose": true,
-     "url": "https://coophaapsalu.ee/toode/kurk-import-kg/",
+     "url": "https://coophaapsalu.ee/toode/kurk-soome-kg-kiles-soome/",
      "perPiece": false,
      "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/23009500.jpg"
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2024/02/23035300.png"
     }
    ]
   },
@@ -5476,8 +5415,8 @@
    "selver": [
     {
      "name": "Tomat, kg",
-     "price": 1.95,
-     "regular": 1.95,
+     "price": 0.99,
+     "regular": 0.99,
      "size": null,
      "loose": true,
      "url": "https://www.selver.ee/tomat-kg",
@@ -5501,26 +5440,15 @@
    ],
    "barbora": [
     {
-     "name": "Kons.kooritud tomatid EXTRA LINE 400g",
-     "price": 0.89,
-     "regular": 0.89,
-     "size": 400.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/kons-kooritud-tomatid-extra-line-400-g-47684",
+     "name": "Tomat lahtine 1 kl., kg",
+     "price": 1.79,
+     "regular": 1.79,
+     "size": null,
+     "loose": true,
+     "url": "https://barbora.ee/p/tomat-lahtine-1-kl-kg",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/d3a98bad-235d-4ea4-bde0-c71f1ddff666_s.png"
-    },
-    {
-     "name": "Tomatid jõhvikamarin.MÕISAPROUA 1000g",
-     "price": 2.79,
-     "regular": 2.79,
-     "size": 1000.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/tomatid-johvikamarin-moisaproua-1000-g",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/c27c0ea6-2b8c-401f-b03b-de160ed6c34a_s.png"
+     "image": "https://cdn.barbora.ee/products/35206be3-a0db-4c84-bd71-8b98debd3db9_s.png"
     }
    ],
    "coop": [
@@ -5541,8 +5469,8 @@
    "selver": [
     {
      "name": "Paprika punane, kg",
-     "price": 2.69,
-     "regular": 2.69,
+     "price": 2.99,
+     "regular": 2.99,
      "size": null,
      "loose": true,
      "url": "https://www.selver.ee/paprika-punane-kg",
@@ -5553,15 +5481,15 @@
    ],
    "rimi": [
     {
-     "name": "Paprika valge 1kl, kg",
-     "price": 3.49,
-     "regular": 3.49,
+     "name": "Paprika punane 1kl, kg",
+     "price": 2.69,
+     "regular": 2.69,
      "size": null,
      "loose": true,
-     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/paprika-ja-piprad/paprika-valge-1kl-kg/p/221465",
+     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/paprika-ja-piprad/paprika-punane-1kl-kg/p/4013396",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_221465_KGM_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4013396_KGM_EE"
     }
    ],
    "barbora": [
@@ -5672,15 +5600,15 @@
    ],
    "rimi": [
     {
-     "name": "Banaan Cavendish 1kl, kg",
-     "price": 1.29,
-     "regular": 1.29,
-     "size": null,
-     "loose": true,
-     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/puuviljad/banaan/banaan-cavendish-1kl-kg/p/270939",
+     "name": "Nektar banaani Rimi 1l",
+     "price": 1.19,
+     "regular": 1.39,
+     "size": 1000.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/joogid/mahlad-mahlajoogid-ja-siirupid/mahlad-joogid---eksootilised/nektar-banaani-rimi-1l/p/803422",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_270939_KGM_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_803422_PCE_EE"
     }
    ],
    "barbora": [
@@ -5714,8 +5642,8 @@
    "selver": [
     {
      "name": "Õun Paulared, kg",
-     "price": 0.79,
-     "regular": 0.79,
+     "price": 0.49,
+     "regular": 0.49,
      "size": null,
      "loose": true,
      "url": "https://www.selver.ee/oun-paulared-kg",
@@ -5727,8 +5655,8 @@
    "rimi": [
     {
      "name": "Õun Champion 1kl kg",
-     "price": 0.54,
-     "regular": 0.54,
+     "price": 0.53,
+     "regular": 0.53,
      "size": null,
      "loose": true,
      "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/puuviljad/oun-ja-pirn/oun-champion-1kl-kg/p/269163",
@@ -5740,8 +5668,8 @@
    "barbora": [
     {
      "name": "Õun Paulared 1kl., kg",
-     "price": 0.57,
-     "regular": 0.57,
+     "price": 0.54,
+     "regular": 0.54,
      "size": null,
      "loose": true,
      "url": "https://barbora.ee/p/oun-paulared-1-kl-kg",
@@ -5768,7 +5696,7 @@
    "selver": [
     {
      "name": "Sidrun, kg",
-     "price": 2.29,
+     "price": 1.49,
      "regular": 2.29,
      "size": null,
      "loose": true,
@@ -5794,7 +5722,7 @@
    "barbora": [
     {
      "name": "Sidrun, kg",
-     "price": 1.49,
+     "price": 2.09,
      "regular": 2.09,
      "size": null,
      "loose": true,
@@ -5834,26 +5762,15 @@
    ],
    "rimi": [
     {
-     "name": "Broilerikoiva hakkliha Rimi 400g",
-     "price": 2.69,
-     "regular": 2.99,
-     "size": 400.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/hakkliha/kanahakkliha/broilerikoiva-hakkliha-rimi-400g/p/813989",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_813989_PCE_EE"
-    },
-    {
-     "name": "Broileririnnafilee hakkliha Fit 300g",
-     "price": 3.29,
-     "regular": 3.29,
+     "name": "Delikatess broilerihakklihasegu Tallegg 300g",
+     "price": 3.19,
+     "regular": 3.69,
      "size": 300.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/hakkliha/kanahakkliha/broileririnnafilee-hakkliha-fit-300g/p/903869",
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/hakkliha/kanahakkliha/delikatess-broilerihakklihasegu-tallegg-300g/p/266352",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_903869_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_266352_PCE_EE"
     }
    ],
    "barbora": [
@@ -5908,29 +5825,18 @@
      "image": "https://www.selver.ee/img/200/200/resize/4/7/4740572004360.jpg"
     },
     {
-     "name": "Kodujuust klassikaline, PIIMAMEISTER OTTO, 440 g",
-     "price": 2.55,
-     "regular": 2.55,
-     "size": 440.0,
+     "name": "Kodujuust 5%, ALMA, 500 g",
+     "price": 2.49,
+     "regular": 2.49,
+     "size": 500.0,
      "loose": false,
-     "url": "https://www.selver.ee/kodujuust-klassikaline-piimameister-otto-440-g",
+     "url": "https://www.selver.ee/kodujuust-5-alma-500-g",
      "perPiece": false,
      "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740572004353.jpg"
+     "image": "https://www.selver.ee/img/200/200/resize/4/7/4740125633511.jpg"
     }
    ],
    "rimi": [
-    {
-     "name": "Kodujuust rõõsa koorega 5% Rimi 500g",
-     "price": 1.69,
-     "regular": 1.95,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/kohupiim-kodujuust/kodujuustud/kodujuust-roosa-koorega-5-rimi-500g/p/804870",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_804870_PCE_EE"
-    },
     {
      "name": "Kodujuust Rimi smart 5% 200g",
      "price": 0.69,
@@ -5941,6 +5847,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_818807_PCE_EE"
+    },
+    {
+     "name": "Kodujuust rõõsa koorega 3% Rimi 500g",
+     "price": 1.79,
+     "regular": 1.79,
+     "size": 500.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/kohupiim-kodujuust/kodujuustud/kodujuust-roosa-koorega-3-rimi-500g/p/804887",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_804887_PCE_EE"
     }
    ],
    "barbora": [
@@ -6096,7 +6013,7 @@
    "rimi": [
     {
      "name": "Bataat kg",
-     "price": 1.99,
+     "price": 1.19,
      "regular": 1.99,
      "size": null,
      "loose": true,
@@ -6224,6 +6141,28 @@
    ],
    "rimi": [
     {
+     "name": "Beebispinat VEG 1kl, 100gr",
+     "price": 1.09,
+     "regular": 1.59,
+     "size": 100.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/rohelised-salatid/beebispinat-veg-1kl-100gr/p/947057",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_947057_PCE_EE"
+    },
+    {
+     "name": "Salat Spinat Rimi 1kl, 65g",
+     "price": 1.59,
+     "regular": 1.59,
+     "size": 65.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/rohelised-salatid/salat-spinat-rimi-1kl-65g/p/297779",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_297779_PCE_EE"
+    },
+    {
      "name": "Mahl spinati, piparmündi värsk. press. 250ml",
      "price": 3.29,
      "regular": 3.29,
@@ -6233,17 +6172,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1373463_PCE_EE"
-    },
-    {
-     "name": "Beebispinat VEG 1kl, 100gr",
-     "price": 1.59,
-     "regular": 1.59,
-     "size": 100.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/rohelised-salatid/beebispinat-veg-1kl-100gr/p/947057",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_947057_PCE_EE"
     }
    ],
    "barbora": [
@@ -6257,6 +6185,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://cdn.barbora.ee/products/0d407a81-5841-43f0-aeca-02f502173d12_s.png"
+    },
+    {
+     "name": "Beebispinat WELL DONE 100g",
+     "price": 1.49,
+     "regular": 1.49,
+     "size": 100.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/beebispinat-well-done-100-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/babed403-d63b-4ea1-8fde-8d01ce54bd2a_s.png"
     }
    ],
    "coop": []
@@ -6291,7 +6230,7 @@
    "barbora": [
     {
      "name": "Avokaado HASS võrgus, 750g",
-     "price": 4.29,
+     "price": 2.99,
      "regular": 4.29,
      "size": 750.0,
      "loose": false,
@@ -6301,39 +6240,28 @@
      "image": "https://cdn.barbora.ee/products/ecf9e295-5c83-4256-8abb-9e4cf6b56c5c_s.png"
     },
     {
-     "name": "Avokaado, tk min. 160g",
-     "price": 1.19,
-     "regular": 1.19,
-     "size": 160.0,
+     "name": "Avokaado Ready to eat WELL DONE, 2tk",
+     "price": 2.49,
+     "regular": 2.49,
+     "size": 340.0,
      "loose": false,
-     "url": "https://barbora.ee/p/avokaado-tk-min-160-g",
+     "url": "https://barbora.ee/p/avokaado-ready-to-eat-well-done-2-tk",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/e951e28e-a3ca-4d35-b7bb-dcec0926ba75_s.png"
+     "image": "https://cdn.barbora.ee/products/0b1051c2-4131-4e58-a067-5f72ad156bf4_s.png"
     }
    ],
    "coop": [
     {
-     "name": "Avokaado Hass võrgus 700g",
-     "price": 3.39,
-     "regular": 3.39,
-     "size": 700.0,
-     "loose": false,
-     "url": "https://coophaapsalu.ee/toode/avokaado-hass-vorgus-700g-kolumbia/",
+     "name": "Avokaado kg",
+     "price": 3.99,
+     "regular": 3.99,
+     "size": null,
+     "loose": true,
+     "url": "https://coophaapsalu.ee/toode/avokaado-kg/",
      "perPiece": false,
      "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2024/03/4740660019566.png"
-    },
-    {
-     "name": "Avokaado söömisvalmis 2tk",
-     "price": 1.99,
-     "regular": 1.99,
-     "size": 340.0,
-     "loose": false,
-     "url": "https://coophaapsalu.ee/toode/avokaado-2tk/",
-     "perPiece": false,
-     "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4779028871911.png"
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/23008532.jpg"
     }
    ]
   },
@@ -6366,22 +6294,22 @@
    ],
    "barbora": [
     {
-     "name": "Suvikõrvits roheline, kg",
-     "price": 1.79,
-     "regular": 2.69,
-     "size": null,
-     "loose": true,
-     "url": "https://barbora.ee/p/suvikorvits-roheline-kg",
+     "name": "Marin.tük.suvikõrvits GOSPODAROCKA 660g",
+     "price": 2.49,
+     "regular": 2.49,
+     "size": 660.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/marin-tuk-suvikorvits-gospodarocka-660-g",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/ee59a283-1992-43f3-bafc-fe24b8118f62_s.png"
+     "image": "https://cdn.barbora.ee/products/903c04dc-82a0-4db1-986f-6785d3ec79ef_s.png"
     }
    ],
    "coop": [
     {
      "name": "Suvikõrvits roheline kg",
-     "price": 3.79,
-     "regular": 3.79,
+     "price": 4.99,
+     "regular": 4.99,
      "size": null,
      "loose": true,
      "url": "https://coophaapsalu.ee/toode/suvikorvits-kg/",
@@ -6395,7 +6323,7 @@
    "selver": [
     {
      "name": "Jääsalat, kg",
-     "price": 3.59,
+     "price": 2.59,
      "regular": 3.59,
      "size": null,
      "loose": true,
@@ -6419,7 +6347,7 @@
     },
     {
      "name": "Salat Rooma Rimi 1kl, 200g",
-     "price": 1.99,
+     "price": 1.19,
      "regular": 1.99,
      "size": 200.0,
      "loose": false,
@@ -6440,13 +6368,24 @@
      "perPiece": true,
      "until": null,
      "image": "https://cdn.barbora.ee/products/4ebe0587-eb43-4cfd-99bb-af67a496732a_s.png"
+    },
+    {
+     "name": "Jääsalat WELL DONE min 400g",
+     "price": 2.19,
+     "regular": 2.19,
+     "size": 400.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/jaasalat-well-done-min-400-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/0fd7a18a-2183-4f65-abae-40e995be4ab6_s.png"
     }
    ],
    "coop": [
     {
      "name": "Jääsalat kg",
-     "price": 2.99,
-     "regular": 2.99,
+     "price": 3.29,
+     "regular": 3.29,
      "size": null,
      "loose": true,
      "url": "https://coophaapsalu.ee/toode/jaasalat-kg/",
@@ -6472,19 +6411,19 @@
    ],
    "rimi": [
     {
-     "name": "Veise antrekoodi steik Rimi 200g",
-     "price": 7.19,
-     "regular": 8.99,
+     "name": "Veise tagaosasteik Rimi 200g",
+     "price": 5.49,
+     "regular": 6.89,
      "size": 200.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/veise--lamba--ja-ulukiliha/veise-antrekoodi-steik-rimi-200g/p/809825",
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/veise--lamba--ja-ulukiliha/veise-tagaosasteik-rimi-200g/p/813281",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_809825_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_813281_PCE_EE"
     },
     {
      "name": "Mahe rohumaaveise minutisteik Linnamäe 220g",
-     "price": 10.65,
+     "price": 8.49,
      "regular": 10.65,
      "size": 220.0,
      "loose": false,
@@ -6525,7 +6464,7 @@
    "selver": [
     {
      "name": "Mahe rohumaaveise hakkliha, LIIVIMAA LIHAVEIS, 300 g",
-     "price": 4.99,
+     "price": 5.79,
      "regular": 5.79,
      "size": 300.0,
      "loose": false,
@@ -6537,15 +6476,15 @@
    ],
    "rimi": [
     {
-     "name": "Veisehakkliha mass Rimi Smart 400g",
-     "price": 3.75,
-     "regular": 3.75,
-     "size": 400.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/hakkliha/veisehakkliha/veisehakkliha-mass-rimi-smart-400g/p/816059",
+     "name": "Mahe lihaveise hakkliha külmutat. kg Rohuline",
+     "price": 18.69,
+     "regular": 21.9,
+     "size": null,
+     "loose": true,
+     "url": "https://www.rimi.ee/epood/ee/tooted/talu-toidab/talu-toidab-kulmutatud-tooted/mahe-lihaveise-hakkliha-kulmutat-kg-rohuline/p/284305",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_816059_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_284305_KGM_EE"
     }
    ],
    "barbora": [
@@ -6579,7 +6518,7 @@
    "selver": [
     {
      "name": "Külmutatud XL krevetid (kooritud, keedetud), GESTUS, 200 g",
-     "price": 4.69,
+     "price": 6.49,
      "regular": 6.49,
      "size": 200.0,
      "loose": false,
@@ -6602,18 +6541,29 @@
    ],
    "rimi": [
     {
-     "name": "Tiigerkrevetid, puh-tud, keedet.ASC 300g",
-     "price": 8.23,
+     "name": "Kuningkrevetid Nowaco kooritud ASC 300g",
+     "price": 10.29,
      "regular": 10.29,
      "size": 300.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kulmutatud-toidukaubad/kulmutatud-kala-ja-mereannid/kulmutatud-mereannid/tiigerkrevetid-puh-tud-keedet-asc-300g/p/965723",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kulmutatud-toidukaubad/kulmutatud-kala-ja-mereannid/kulmutatud-mereannid/kuningkrevetid-nowaco-kooritud-asc-300g/p/964569",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_965723_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_964569_PCE_EE"
     }
    ],
    "barbora": [
+    {
+     "name": "Külmutatud krevetid 31/40 VICI 800g",
+     "price": 17.99,
+     "regular": 17.99,
+     "size": 800.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/kulmutatud-krevetid-31-40-vici-800-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/edb11b1c-9e80-4336-8c5d-071f3d9a3ca1_s.png"
+    },
     {
      "name": "Külm. krevetid keed. koor, 500/800,300g",
      "price": 6.99,
@@ -6624,17 +6574,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://cdn.barbora.ee/products/29c5fd3f-aa82-4cff-b6f3-3fc40973e1dc_s.png"
-    },
-    {
-     "name": "Külm.kuninglikud krevetid NOWACO 225g",
-     "price": 6.29,
-     "regular": 6.29,
-     "size": 225.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/kulm-kuninglikud-krevetid-nowaco-225-g",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/9e4f2548-1ab0-4669-b063-904b20edbc7c_s.png"
     }
    ],
    "coop": [
@@ -6679,7 +6618,7 @@
    "rimi": [
     {
      "name": "Sea sisefilee Rakvere kg",
-     "price": 6.99,
+     "price": 7.99,
      "regular": 11.19,
      "size": null,
      "loose": true,
@@ -6720,15 +6659,15 @@
    "selver": [],
    "rimi": [
     {
-     "name": "Juust Parmigiano Reggi. Salling Princip 200g",
+     "name": "Juust Rimi Grana Padano 200g",
      "price": 5.99,
-     "regular": 6.99,
+     "regular": 5.99,
      "size": 200.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/tukijuustud/juust-parmigiano-reggi-salling-princip-200g/p/816766",
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/tukijuustud/juust-rimi-grana-padano-200g/p/812694",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_816766_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_812694_PCE_EE"
     },
     {
      "name": "Juust Parmigiano Reggiano 100g",
@@ -6917,7 +6856,7 @@
    "rimi": [
     {
      "name": "Risotoriis Veski Mati 500g",
-     "price": 2.49,
+     "price": 2.19,
      "regular": 2.49,
      "size": 500.0,
      "loose": false,
@@ -6982,7 +6921,7 @@
    "rimi": [
     {
      "name": "Keedusink pere Rakvere 300g",
-     "price": 3.19,
+     "price": 2.59,
      "regular": 3.19,
      "size": 300.0,
      "loose": false,
@@ -7001,30 +6940,30 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4004797_PCE_EE"
+    },
+    {
+     "name": "Sink Argal Mini 1kg",
+     "price": 9.99,
+     "regular": 33.99,
+     "size": 1000.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sink-peekon-vinnutatud-lihatooted/vinnutatud-lihatooted/sink-argal-mini-1kg/p/980604",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_980604_PCE_EE"
     }
    ],
    "barbora": [
     {
-     "name": "Pere keedusink RAKVERE,300g",
-     "price": 2.02,
-     "regular": 2.69,
-     "size": 300.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/pere-keedusink-rakvere-300-g",
+     "name": "Keedusink Viru RAKVERE, kg-lett",
+     "price": 7.99,
+     "regular": 9.49,
+     "size": null,
+     "loose": true,
+     "url": "https://barbora.ee/p/keedusink-viru-rakvere-kg-lett",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/42a3a118-157a-40a7-a0a1-d9d147bf1523_s.png"
-    },
-    {
-     "name": "Sink Vinnutatud BAJORU 110g viil",
-     "price": 1.99,
-     "regular": 1.99,
-     "size": 110.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/sink-vinnutatud-bajoru-110-g-viil",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/73a9bef9-0aee-4631-929e-0b2cebdca0d8_s.png"
+     "image": "https://cdn.barbora.ee/products/ff722e29-65d6-4d3e-9b7f-d704c43ec320_s.png"
     }
    ],
    "coop": [
@@ -7091,7 +7030,7 @@
    "rimi": [
     {
      "name": "Juust Mozzarella Rimi 45% 125g",
-     "price": 0.99,
+     "price": 1.39,
      "regular": 1.39,
      "size": 125.0,
      "loose": false,
@@ -7102,7 +7041,7 @@
     },
     {
      "name": "Mozzarella juust viilutatud 42% Rimi 150g",
-     "price": 1.99,
+     "price": 1.79,
      "regular": 1.99,
      "size": 150.0,
      "loose": false,
@@ -7125,15 +7064,15 @@
      "image": "https://cdn.barbora.ee/products/cd1c0693-b994-40bc-bbc8-8635731c520f_s.png"
     },
     {
-     "name": "Juust Mozzarella WELL DONE 45% riiv.150g",
-     "price": 1.49,
-     "regular": 1.49,
-     "size": 150.0,
+     "name": "Juust Mozzarella Light FARM MILK 20%125g",
+     "price": 0.99,
+     "regular": 0.99,
+     "size": 125.0,
      "loose": false,
-     "url": "https://barbora.ee/p/juust-mozzarella-well-done-45-proc-riiv-150-g",
+     "url": "https://barbora.ee/p/juust-mozzarella-light-farm-milk-20-proc-125-g",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/e351b105-b6da-4856-a423-4aa82833c2bd_s.png"
+     "image": "https://cdn.barbora.ee/products/b2652a67-6bb5-4ef0-90d9-7de6495c8533_s.png"
     },
     {
      "name": "Juust Mozzarella FORMAGIA 220g/125g",
@@ -7319,28 +7258,28 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_901189_PCE_EE"
     },
     {
-     "name": "Sulatatud juust Alma 200g",
-     "price": 1.49,
-     "regular": 1.89,
+     "name": "Sulatatud juust Merevaik 200g",
+     "price": 1.59,
+     "regular": 1.99,
      "size": 200.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/maardejuustud-toorjuustud-suitsujuustud/sulatatud-juust-alma-200g/p/4008869",
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/maardejuustud-toorjuustud-suitsujuustud/sulatatud-juust-merevaik-200g/p/200316",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4008869_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_200316_PCE_EE"
     }
    ],
    "barbora": [
     {
-     "name": "Sul.juust MEREVAIK krevettidega 200g",
-     "price": 1.39,
-     "regular": 1.99,
-     "size": 200.0,
+     "name": "Sul.juust MEREVAIK nat. 370g",
+     "price": 2.99,
+     "regular": 2.99,
+     "size": 370.0,
      "loose": false,
-     "url": "https://barbora.ee/p/sul-juust-merevaik-krevettidega-200-g",
+     "url": "https://barbora.ee/p/sul-juust-merevaik-nat-370-g",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/8fa8f03e-a789-48cd-9f24-dd780a3e7e03_s.png"
+     "image": "https://cdn.barbora.ee/products/84001315-3ed3-4248-a9fa-e0755cd0662a_s.png"
     },
     {
      "name": "Sulatatud juust Original WELL DONE 175g",
@@ -7354,15 +7293,15 @@
      "image": "https://cdn.barbora.ee/products/771ec5a6-0a54-4a1c-a3e1-6ef99803ac65_s.png"
     },
     {
-     "name": "Sul.juust MEREVAIK nat. 370g",
-     "price": 2.99,
-     "regular": 2.99,
-     "size": 370.0,
+     "name": "Sulatatud juust HIIRTE JUUST, 400g",
+     "price": 3.55,
+     "regular": 3.55,
+     "size": 400.0,
      "loose": false,
-     "url": "https://barbora.ee/p/sul-juust-merevaik-nat-370-g",
+     "url": "https://barbora.ee/p/sulatatud-juust-hiirte-juust-400-g",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/84001315-3ed3-4248-a9fa-e0755cd0662a_s.png"
+     "image": "https://cdn.barbora.ee/products/0bc21ceb-f902-491b-b7c4-7143abbe0b13_s.png"
     }
    ],
    "coop": [
@@ -7429,8 +7368,8 @@
     },
     {
      "name": "Sriracha suit.tšillikaste Flying Goose 200ml",
-     "price": 4.79,
-     "regular": 4.79,
+     "price": 3.99,
+     "regular": 3.99,
      "size": 200.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/maailmakook/tai-kook/sriracha-suit-tsillikaste-flying-goose-200ml/p/1019655",
@@ -7515,15 +7454,15 @@
    ],
    "rimi": [
     {
-     "name": "Magus tšillikaste Rimi Planet 700ml",
-     "price": 3.95,
-     "regular": 3.95,
+     "name": "Tšillikaste magus Thai Choice 700ml",
+     "price": 3.49,
+     "regular": 4.75,
      "size": 700.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/maailmakook/tai-kook/magus-tsillikaste-rimi-planet-700ml/p/811613",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/maailmakook/tai-kook/tsillikaste-magus-thai-choice-700ml/p/110732",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_811613_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_110732_PCE_EE"
     },
     {
      "name": "Magus tšillikaste Santa Maria 500g",
@@ -7724,19 +7663,7 @@
      "image": "https://cdn.barbora.ee/products/b540ef01-f998-4285-b6b3-5f82ec558729_s.png"
     }
    ],
-   "coop": [
-    {
-     "name": "Tofu maitsestamata Bon Vegan 250g",
-     "price": 2.75,
-     "regular": 2.75,
-     "size": 250.0,
-     "loose": false,
-     "url": "https://coophaapsalu.ee/toode/tofu-maitsestamata-250g/",
-     "perPiece": false,
-     "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4742117000356.jpg"
-    }
-   ]
+   "coop": []
   },
   "edamame": {
    "selver": [
@@ -7766,8 +7693,8 @@
     },
     {
      "name": "Edamame sojaoad Rimi Planet 450g",
-     "price": 3.49,
-     "regular": 3.49,
+     "price": 4.09,
+     "regular": 4.09,
      "size": 450.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/kulmutatud-toidukaubad/kulmutatud-koogiviljad-marjad/kulmutatud-koogiviljad/edamame-sojaoad-rimi-planet-450g/p/815502",
@@ -7830,30 +7757,8 @@
    ],
    "rimi": [
     {
-     "name": "Mais magus Rimi 340g/285g",
-     "price": 1.19,
-     "regular": 1.79,
-     "size": 285.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/mais/mais-magus-rimi-340g-285g/p/801105",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_801105_PCE_EE"
-    },
-    {
-     "name": "Mais duopakk Bonduelle 340g/2x140g",
-     "price": 2.29,
-     "regular": 2.29,
-     "size": 280.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/mais/mais-duopakk-bonduelle-340g-2x140g/p/184058",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_184058_PCE_EE"
-    },
-    {
      "name": "Mais Bonduelle 670g/570g",
-     "price": 3.49,
+     "price": 2.99,
      "regular": 3.49,
      "size": 570.0,
      "loose": false,
@@ -7861,6 +7766,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_137036_PCE_EE"
+    },
+    {
+     "name": "Konserveeritud magus mais Rimi 165g/140g",
+     "price": 0.79,
+     "regular": 1.35,
+     "size": 140.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/mais/konserveeritud-magus-mais-rimi-165g-140g/p/810858",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_810858_PCE_EE"
     }
    ],
    "barbora": [
@@ -7928,7 +7844,7 @@
    "rimi": [
     {
      "name": "Sink Pancetta Tesa Selection by Rimi 100g",
-     "price": 1.99,
+     "price": 2.15,
      "regular": 2.89,
      "size": 100.0,
      "loose": false,
@@ -7998,7 +7914,7 @@
    "selver": [
     {
      "name": "Till taldrikul, GRÜNE FEE, 25 g",
-     "price": 1.79,
+     "price": 1.39,
      "regular": 1.79,
      "size": 25.0,
      "loose": false,
@@ -8011,7 +7927,7 @@
    "rimi": [
     {
      "name": "Till Rimi 100g",
-     "price": 1.65,
+     "price": 1.16,
      "regular": 1.65,
      "size": 100.0,
      "loose": false,
@@ -8022,7 +7938,7 @@
     },
     {
      "name": "Till Rimi 30g",
-     "price": 0.79,
+     "price": 0.55,
      "regular": 0.79,
      "size": 30.0,
      "loose": false,
@@ -8074,7 +7990,7 @@
    "selver": [
     {
      "name": "Varsseller kiles, 450 g",
-     "price": 1.49,
+     "price": 2.19,
      "regular": 2.19,
      "size": 450.0,
      "loose": false,
@@ -8127,28 +8043,6 @@
    ],
    "rimi": [
     {
-     "name": "Kalamoni oliivid kivideta Salling 290g",
-     "price": 1.99,
-     "regular": 1.99,
-     "size": 290.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/oliivid/kalamoni-oliivid-kivideta-salling-290g/p/817538",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_817538_PCE_EE"
-    },
-    {
-     "name": "Rohel. oliivid Rimi Smart kivideta 280g/110g",
-     "price": 1.18,
-     "regular": 1.18,
-     "size": 110.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/oliivid/rohel-oliivid-rimi-smart-kivideta-280g-110g/p/812168",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_812168_PCE_EE"
-    },
-    {
      "name": "Mustad oliivid Rimi kivideta 935g/455g",
      "price": 3.55,
      "regular": 3.55,
@@ -8158,6 +8052,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_807183_PCE_EE"
+    },
+    {
+     "name": "Kalamoni oliivid kivideta Salling 290g",
+     "price": 2.49,
+     "regular": 2.49,
+     "size": 290.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/oliivid/kalamoni-oliivid-kivideta-salling-290g/p/817538",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_817538_PCE_EE"
     }
    ],
    "barbora": [
@@ -8237,7 +8142,7 @@
    "rimi": [
     {
      "name": "Petersell Rimi 30g",
-     "price": 0.73,
+     "price": 0.51,
      "regular": 0.73,
      "size": 30.0,
      "loose": false,
@@ -8245,17 +8150,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_817307_PCE_EE"
-    },
-    {
-     "name": "Petersell Grüne Fee 50g",
-     "price": 2.05,
-     "regular": 2.05,
-     "size": 50.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/maitsetaimed/maitsetaimed/petersell-grune-fee-50g/p/4006266",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4006266_PCE_EE"
     }
    ],
    "barbora": [
@@ -8354,7 +8248,7 @@
    "rimi": [
     {
      "name": "Koriander Rimi 20g",
-     "price": 1.09,
+     "price": 0.76,
      "regular": 1.09,
      "size": 20.0,
      "loose": false,
@@ -8416,11 +8310,23 @@
      "image": "https://www.selver.ee/img/200/200/resize/4/7/4741116000510.jpg"
     }
    ],
-   "rimi": [],
+   "rimi": [
+    {
+     "name": "Roheline sibul pakitud 100g",
+     "price": 1.89,
+     "regular": 1.89,
+     "size": 100.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/maitsetaimed/maitsetaimed/roheline-sibul-pakitud-100g/p/4011922",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4011922_PCE_EE"
+    }
+   ],
    "barbora": [
     {
      "name": "Roheline sibul pakitud 150g",
-     "price": 1.69,
+     "price": 2.19,
      "regular": 2.19,
      "size": 150.0,
      "loose": false,
@@ -8448,7 +8354,7 @@
    "selver": [
     {
      "name": "Ingver, kg",
-     "price": 4.29,
+     "price": 2.99,
      "regular": 4.29,
      "size": null,
      "loose": true,
@@ -8461,8 +8367,8 @@
    "rimi": [
     {
      "name": "Ingver kg",
-     "price": 4.29,
-     "regular": 4.29,
+     "price": 4.49,
+     "regular": 4.49,
      "size": null,
      "loose": true,
      "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/muud-juurviljad/ingver-kg/p/276593",
@@ -8556,8 +8462,8 @@
    "selver": [
     {
      "name": "Porrulauk, kg",
-     "price": 2.59,
-     "regular": 2.59,
+     "price": 2.99,
+     "regular": 2.99,
      "size": null,
      "loose": true,
      "url": "https://www.selver.ee/porrulauk-kg",
@@ -8583,8 +8489,8 @@
    "coop": [
     {
      "name": "Porrulauk kg",
-     "price": 2.39,
-     "regular": 2.39,
+     "price": 2.59,
+     "regular": 2.59,
      "size": null,
      "loose": true,
      "url": "https://coophaapsalu.ee/toode/porrulauk-kg/",
@@ -8652,15 +8558,15 @@
    ],
    "rimi": [
     {
-     "name": "Sea välisfilee Rakvere kg",
-     "price": 9.99,
-     "regular": 9.99,
-     "size": null,
-     "loose": true,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sealiha/varske-sealiha/sea-valisfilee-rakvere-kg/p/200794",
+     "name": "Sea välisfilee kondita, viilutatud Rimi 310g",
+     "price": 1.99,
+     "regular": 3.25,
+     "size": 310.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sealiha/varske-sealiha/sea-valisfilee-kondita-viilutatud-rimi-310g/p/288492",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_200794_KGM_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_288492_PCE_EE"
     }
    ],
    "barbora": [
@@ -8678,15 +8584,15 @@
    ],
    "coop": [
     {
-     "name": "S/K seavälisfilee Rannarootsi ~500g v/p",
-     "price": 10.9,
-     "regular": 10.9,
-     "size": null,
-     "loose": true,
-     "url": "https://coophaapsalu.ee/toode/s-k-seavalisfilee-kg/",
+     "name": "Viini snitsel sea välisfileest Rannarootsi 400g",
+     "price": 4.49,
+     "regular": 4.49,
+     "size": 400.0,
+     "loose": false,
+     "url": "https://coophaapsalu.ee/toode/viini-snitsel-400g/",
      "perPiece": false,
      "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/05/23296741.png"
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740296008057.jpg"
     }
    ]
   },
@@ -8706,15 +8612,15 @@
    ],
    "rimi": [
     {
-     "name": "Broileri kintsuliha, värske, A-kl Tallegg kg",
-     "price": 8.99,
-     "regular": 11.99,
-     "size": null,
-     "loose": true,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/linnuliha/varske-kana-broiler/broileri-kintsuliha-varske-a-kl-tallegg-kg/p/291450",
+     "name": "Broilerikintsuliha värske A-klass M&M 450g",
+     "price": 4.29,
+     "regular": 5.29,
+     "size": 450.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/linnuliha/varske-kana-broiler/broilerikintsuliha-varske-a-klass-m-m-450g/p/4012348",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_291450_KGM_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4012348_PCE_EE"
     }
    ],
    "barbora": [
@@ -8772,7 +8678,7 @@
    "rimi": [
     {
      "name": "Verivorst Maitselt Mahe M&M 900g",
-     "price": 2.99,
+     "price": 2.79,
      "regular": 3.99,
      "size": 900.0,
      "loose": false,
@@ -8782,50 +8688,28 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_294984_PCE_EE"
     },
     {
-     "name": "Verivorst Rakvere 500g",
-     "price": 1.89,
-     "regular": 2.35,
+     "name": "Verivorst Memme Maks&Moorits 500g",
+     "price": 1.85,
+     "regular": 2.69,
      "size": 500.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/grill--ja-verivorstid-eelkupsetatud-lihatooted/verivorstid/verivorst-rakvere-500g/p/270143",
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/grill--ja-verivorstid-eelkupsetatud-lihatooted/verivorstid/verivorst-memme-maks-moorits-500g/p/4001299",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_270143_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_4001299_PCE_EE"
     }
    ],
    "barbora": [
     {
-     "name": "Verivorst RAKVERE, 500g",
-     "price": 1.89,
-     "regular": 2.49,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/verivorst-rakvere-500-g",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/4f95c6b5-e581-40b1-a9bd-3e13333734c2_s.png"
-    },
-    {
-     "name": "Verivorst maasuitsulihaga M&M,360g",
-     "price": 1.99,
-     "regular": 1.99,
-     "size": 360.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/verivorst-maasuitsulihaga-m-m-360-g",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/89776c12-3061-4014-9a6f-f01838a0cc66_s.png"
-    },
-    {
-     "name": "Maitselt mahedad verivorstid M&M,900g",
-     "price": 3.99,
+     "name": "Verivorst Maitselt Mahe M&M,kg-lett",
+     "price": 2.79,
      "regular": 3.99,
-     "size": 900.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/maitselt-mahedad-verivorstid-m-m-900-g",
+     "size": null,
+     "loose": true,
+     "url": "https://barbora.ee/p/verivorst-maitselt-mahe-m-m-kg-lett",
      "perPiece": false,
      "until": null,
-     "image": "https://cdn.barbora.ee/products/019db461-bca5-4ec2-a97a-7a891196e432_s.png"
+     "image": "https://cdn.barbora.ee/products/569f9404-04af-4546-87fa-339e7ac7e9db_s.png"
     }
    ],
    "coop": [
@@ -8841,15 +8725,15 @@
      "image": "https://coophaapsalu.ee/wp-content/uploads/2021/10/4740171187211-1.png"
     },
     {
-     "name": "Verivorst maasuitsulihaga Maks&Moorits 360g",
+     "name": "Verivorstirõngas Rannarootsi 300g",
      "price": 1.99,
      "regular": 1.99,
-     "size": 360.0,
+     "size": 300.0,
      "loose": false,
-     "url": "https://coophaapsalu.ee/toode/verivorst-maasuitsulihaga-maksmoorits-360g/",
+     "url": "https://coophaapsalu.ee/toode/verivorstirongas-rannarootsi-300g/",
      "perPiece": false,
      "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2026/12/4740171189659.png"
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2026/10/4740296004707.png"
     }
    ]
   },
@@ -8977,6 +8861,28 @@
    ],
    "barbora": [
     {
+     "name": "Vürtsikilud Balti BRIIS, 400g",
+     "price": 1.46,
+     "regular": 1.95,
+     "size": 400.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/vurtsikilud-balti-briis-400-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/5ba2b3a5-7493-4a8d-98dd-d34b0a50749f_s.png"
+    },
+    {
+     "name": "Kilud Tallinna BRIIS, 140g",
+     "price": 1.49,
+     "regular": 1.99,
+     "size": 140.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/kilud-tallinna-briis-140-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/b2a3c383-652f-4b46-8d4f-fe2f9fa0bed1_s.png"
+    },
+    {
      "name": "Vürtsikilud KALURI, 1kg",
      "price": 4.49,
      "regular": 4.49,
@@ -8986,17 +8892,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://cdn.barbora.ee/products/266ccae4-720b-410b-b558-28999a59b638_s.png"
-    },
-    {
-     "name": "Vürtsikilud KALURI, 500g",
-     "price": 2.39,
-     "regular": 2.39,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/vurtsikilud-kaluri-500-g",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/2efc1cbf-9f15-484b-909f-d4a1c66e6008_s.png"
     }
    ],
    "coop": [
@@ -9086,17 +8981,6 @@
    ],
    "barbora": [
     {
-     "name": "Heeringafil.sool.tradits.õlis OCEAN 1kg",
-     "price": 5.49,
-     "regular": 5.49,
-     "size": 1000.0,
-     "loose": false,
-     "url": "https://barbora.ee/p/heeringafil-sool-tradits-olis-ocean-1-kg",
-     "perPiece": false,
-     "until": null,
-     "image": "https://cdn.barbora.ee/products/34bd7079-9cb9-4637-bf6d-35772474363e_s.png"
-    },
-    {
      "name": "Heeringafil.sool.tradits.OCEAN õlis,400g",
      "price": 2.29,
      "regular": 2.29,
@@ -9106,6 +8990,28 @@
      "perPiece": false,
      "until": null,
      "image": "https://cdn.barbora.ee/products/7994b4c4-8e9b-46c3-955b-41127817eb79_s.png"
+    },
+    {
+     "name": "Heeringafil.sool.tradits.OCEAN õlis,220g",
+     "price": 1.35,
+     "regular": 1.35,
+     "size": 220.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/heeringafil-sool-tradits-ocean-olis-220-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/92b74e03-51c8-413b-9bcb-e9d5be303767_s.png"
+    },
+    {
+     "name": "Heeringaf.Tradicine õlis EDEGA,1kg",
+     "price": 7.19,
+     "regular": 7.19,
+     "size": 1000.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/heeringaf-tradicine-olis-edega-1-kg",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/0e4cdee5-d7ab-4e3b-a042-6f936ad86ef3_s.png"
     }
    ],
    "coop": [
@@ -9172,8 +9078,8 @@
    "rimi": [
     {
      "name": "Keefir Rimi 2,5% 1kg",
-     "price": 0.68,
-     "regular": 0.68,
+     "price": 0.69,
+     "regular": 0.69,
      "size": 1000.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/hapupiim-ja-keefir/keefir-rimi-2-5-1kg/p/813712",
@@ -9366,6 +9272,17 @@
    ],
    "rimi": [
     {
+     "name": "Riisinuudlid Tai Thai Choice 454g",
+     "price": 2.99,
+     "regular": 3.95,
+     "size": 454.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/maailmakook/nuudlid/riisinuudlid-tai-thai-choice-454g/p/136213",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_136213_PCE_EE"
+    },
+    {
      "name": "Riisinuudlid Salling 200g",
      "price": 1.69,
      "regular": 1.69,
@@ -9375,28 +9292,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_817924_PCE_EE"
-    },
-    {
-     "name": "Riisinuudlid Santa Maria 180g",
-     "price": 3.15,
-     "regular": 3.15,
-     "size": 180.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/maailmakook/nuudlid/riisinuudlid-santa-maria-180g/p/177915",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_177915_PCE_EE"
-    },
-    {
-     "name": "Riisinuudlid Tai Thai Choice 454g",
-     "price": 3.95,
-     "regular": 3.95,
-     "size": 454.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/maailmakook/nuudlid/riisinuudlid-tai-thai-choice-454g/p/136213",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_136213_PCE_EE"
     }
    ],
    "barbora": [
@@ -9497,26 +9392,26 @@
    ],
    "rimi": [
     {
-     "name": "Röstitud maapähklid soolaga Estrella 240g",
-     "price": 2.99,
-     "regular": 2.99,
-     "size": 240.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/maiustused-ja-snakid/kuivatatud-puuviljad-ja-pahklid/maitsestatud-pahklid-ja-puuviljad/rostitud-maapahklid-soolaga-estrella-240g/p/1019414",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1019414_PCE_EE"
-    },
-    {
-     "name": "Krõbedad maapähklid juustumaits. Rimi 140g",
-     "price": 1.95,
-     "regular": 1.95,
+     "name": "Maapähklid salsamaitselised Taffel 140g",
+     "price": 1.79,
+     "regular": 2.29,
      "size": 140.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/maiustused-ja-snakid/kuivatatud-puuviljad-ja-pahklid/maitsestatud-pahklid-ja-puuviljad/krobedad-maapahklid-juustumaits-rimi-140g/p/1022429",
+     "url": "https://www.rimi.ee/epood/ee/tooted/maiustused-ja-snakid/kuivatatud-puuviljad-ja-pahklid/maitsestatud-pahklid-ja-puuviljad/maapahklid-salsamaitselised-taffel-140g/p/1008747",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1022429_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1008747_PCE_EE"
+    },
+    {
+     "name": "Krõb.maapähklid juustu-sibula Eesti Wärk 170g",
+     "price": 2.59,
+     "regular": 2.59,
+     "size": 170.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/talu-toidab/talu-toidab-maiustused-snakid/talu-toidab-snakid/krob-maapahklid-juustu-sibula-eesti-wark-170g/p/1023250",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1023250_PCE_EE"
     }
    ],
    "barbora": [
@@ -9715,6 +9610,28 @@
    ],
    "rimi": [
     {
+     "name": "Pohlamoos Põltsamaa 380g",
+     "price": 2.89,
+     "regular": 3.69,
+     "size": 380.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/magusad-hoidised/moos-ja-marmelaad/pohlamoos-poltsamaa-380g/p/183485",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_183485_PCE_EE"
+    },
+    {
+     "name": "Pohlamoos Meie Mari 310g",
+     "price": 3.49,
+     "regular": 4.19,
+     "size": 310.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/magusad-hoidised/moos-ja-marmelaad/pohlamoos-meie-mari-310g/p/1012311",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1012311_PCE_EE"
+    },
+    {
      "name": "Pohlamoos Rimi 400g",
      "price": 3.49,
      "regular": 3.49,
@@ -9724,17 +9641,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_818938_PCE_EE"
-    },
-    {
-     "name": "Pohlamoos pudelis Felix 385g",
-     "price": 3.69,
-     "regular": 3.69,
-     "size": 385.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/magusad-hoidised/moos-ja-marmelaad/pohlamoos-pudelis-felix-385g/p/1025680",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1025680_PCE_EE"
     }
    ],
    "barbora": [
@@ -9954,37 +9860,26 @@
    ],
    "rimi": [
     {
-     "name": "Ekstra väärisoliiviõli Rimi 750ml",
+     "name": "Ekstra väärisoliiviõli Rimi 1l",
      "price": 7.99,
-     "regular": 7.99,
-     "size": 750.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/oli-ja-aadikas/vaarisoliiviolid/ekstra-vaarisoliivioli-rimi-750ml/p/803240",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_803240_PCE_EE"
-    },
-    {
-     "name": "Ekstra väärisoliiviõli Borges 500ml",
-     "price": 6.79,
-     "regular": 9.85,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/oli-ja-aadikas/vaarisoliiviolid/ekstra-vaarisoliivioli-borges-500ml/p/101346",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_101346_PCE_EE"
-    },
-    {
-     "name": "Oliiviõli Extra Light Rimi 1l",
-     "price": 13.29,
-     "regular": 13.29,
+     "regular": 15.49,
      "size": 1000.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/oli-ja-aadikas/oliivioli/oliivioli-extra-light-rimi-1l/p/808051",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/oli-ja-aadikas/vaarisoliiviolid/ekstra-vaarisoliivioli-rimi-1l/p/808052",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_808051_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_808052_PCE_EE"
+    },
+    {
+     "name": "Oliiviõli Extra Light Rimi 750ml",
+     "price": 9.29,
+     "regular": 9.29,
+     "size": 750.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/oli-ja-aadikas/oliivioli/oliivioli-extra-light-rimi-750ml/p/803242",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_803242_PCE_EE"
     }
    ],
    "barbora": [
@@ -10122,15 +10017,15 @@
    ],
    "coop": [
     {
-     "name": "Sai Coop 500g viilutatud",
-     "price": 0.89,
-     "regular": 0.89,
+     "name": "Tosta röstsai viil 500g Eesti Pagar",
+     "price": 0.69,
+     "regular": 0.69,
      "size": 500.0,
      "loose": false,
-     "url": "https://coophaapsalu.ee/toode/sai-coop-500g/",
+     "url": "https://coophaapsalu.ee/toode/tosta-rostsai-500g/",
      "perPiece": false,
      "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740660009802.png"
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740086007222.png"
     },
     {
      "name": "Perenaise sai viil 320g Eesti Pagar",
@@ -10143,6 +10038,19 @@
      "until": null,
      "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/4740086000728.jpg"
     }
+   ],
+   "lidl": [
+    {
+     "name": "Röstsai",
+     "price": 1.15,
+     "regular": 1.45,
+     "size": 500.0,
+     "loose": false,
+     "url": "https://www.lidl.ee/p/rostsai/p11476911",
+     "perPiece": false,
+     "until": "2026-12-20",
+     "image": "https://www.lidl.ee/assets/gcp979ce785b7c74d23a242e19ab255a9aa.png"
+    }
    ]
   },
   "sinimerekarbid": {
@@ -10150,7 +10058,7 @@
    "rimi": [
     {
      "name": "Sinimerekarbid 40/60 ASC, külmut.,Tšiili 1kg",
-     "price": 5.99,
+     "price": 7.49,
      "regular": 7.49,
      "size": 1000.0,
      "loose": false,
@@ -10252,7 +10160,19 @@
      "image": "https://www.selver.ee/img/200/200/resize/2/3/2322233200001.jpg"
     }
    ],
-   "rimi": [],
+   "rimi": [
+    {
+     "name": "Pardikoivad värske Reinuvaderi kg",
+     "price": 14.99,
+     "regular": 14.99,
+     "size": null,
+     "loose": true,
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/linnuliha/part-hani-kalkun/pardikoivad-varske-reinuvaderi-kg/p/285147",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_285147_KGM_EE"
+    }
+   ],
    "barbora": [
     {
      "name": "Jahutatud pardikoivad, A klass,kg",
@@ -10271,15 +10191,15 @@
   "ubatomatis": {
    "selver": [
     {
-     "name": "Oad, tomatikastmes, küpsetatud, GESTUS, 420 g",
-     "price": 1.39,
-     "regular": 1.39,
-     "size": 420.0,
+     "name": "Valge uba tomatikastmes, BONDUELLE, 425 ml",
+     "price": 1.79,
+     "regular": 2.09,
+     "size": 425.0,
      "loose": false,
-     "url": "https://www.selver.ee/oad-tomatikastmes-kupsetatud-gestus-420-g",
+     "url": "https://www.selver.ee/valge-uba-tomatikastmes-bonduelle-425-ml",
      "perPiece": false,
      "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/5/7/5701410369620.jpg"
+     "image": "https://www.selver.ee/img/200/200/resize/3/0/3083680001793.jpg"
     },
     {
      "name": "Oad tomati kastmes, NOLIKO, 370 ml",
@@ -10293,15 +10213,15 @@
      "image": "https://www.selver.ee/img/200/200/resize/5/4/5410153518331.jpg"
     },
     {
-     "name": "Valge uba tomatikastmes, BONDUELLE, 425 ml",
-     "price": 1.79,
-     "regular": 2.09,
-     "size": 425.0,
+     "name": "Küpsetatud aedoad tomatikastmes, HEINZ, 466 g (bruto)",
+     "price": 1.99,
+     "regular": 2.49,
+     "size": 466.0,
      "loose": false,
-     "url": "https://www.selver.ee/valge-uba-tomatikastmes-bonduelle-425-ml",
+     "url": "https://www.selver.ee/kupsetatud-aedoad-tomatikastmes-heinz-466-g-bruto",
      "perPiece": false,
      "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/3/0/3083680001793.jpg"
+     "image": "https://www.selver.ee/img/200/200/resize/5/0/5000157024671.jpg"
     }
    ],
    "rimi": [
@@ -10412,6 +10332,17 @@
    ],
    "rimi": [
     {
+     "name": "Kuskuss Rimi Planet 500g",
+     "price": 1.89,
+     "regular": 1.89,
+     "size": 500.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/teraviljad-ja-kaunviljad/manna-bulgur-kuskuss/kuskuss-rimi-planet-500g/p/809488",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_809488_PCE_EE"
+    },
+    {
      "name": "Kuskuss Moyen Rimi Smart 300g",
      "price": 1.15,
      "regular": 1.15,
@@ -10421,17 +10352,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_815547_PCE_EE"
-    },
-    {
-     "name": "Kuskuss Rimi Planet 500g",
-     "price": 2.39,
-     "regular": 2.39,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/teraviljad-ja-kaunviljad/manna-bulgur-kuskuss/kuskuss-rimi-planet-500g/p/809488",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_809488_PCE_EE"
     }
    ],
    "barbora": [
@@ -10476,8 +10396,30 @@
    ],
    "rimi": [
     {
+     "name": "Basiilikupesto Selection By Rimi 185g",
+     "price": 1.99,
+     "regular": 1.99,
+     "size": 185.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/pesto/basiilikupesto-selection-by-rimi-185g/p/804847",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_804847_PCE_EE"
+    },
+    {
+     "name": "Tillipesto Selection by Rimi 130g",
+     "price": 1.95,
+     "regular": 1.95,
+     "size": 130.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/pesto/tillipesto-selection-by-rimi-130g/p/807896",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_807896_PCE_EE"
+    },
+    {
      "name": "Basiilikupesto Salling 200g",
-     "price": 2.29,
+     "price": 2.55,
      "regular": 2.55,
      "size": 200.0,
      "loose": false,
@@ -10485,17 +10427,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_817507_PCE_EE"
-    },
-    {
-     "name": "Basiilikupesto Selection by Rimi 130g",
-     "price": 1.59,
-     "regular": 1.59,
-     "size": 130.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/kastmed-ketsupid-sinep-ja-madaroigas/pesto/basiilikupesto-selection-by-rimi-130g/p/803253",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_803253_PCE_EE"
     }
    ],
    "barbora": [
@@ -10513,15 +10444,15 @@
    ],
    "coop": [
     {
-     "name": "Pesto Coop 190g Alla Genovese basiilikukaste",
-     "price": 2.59,
-     "regular": 2.59,
+     "name": "Roheline pesto Panzani 190g kreemjas",
+     "price": 3.55,
+     "regular": 3.55,
      "size": 190.0,
      "loose": false,
-     "url": "https://coophaapsalu.ee/toode/coop-pesto-190g-alla-genovese-basiiliku/",
+     "url": "https://coophaapsalu.ee/toode/panzani-roheline-pesto-190g-kreemjas/",
      "perPiece": false,
      "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2023/06/8005781203109.png"
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2026/03/3038359912351.png"
     },
     {
      "name": "Roheline pestokaste Oilio 130g basiilikuga",
@@ -10563,19 +10494,8 @@
    ],
    "rimi": [
     {
-     "name": "Salatijuust Rimi 40% 500g",
-     "price": 3.89,
-     "regular": 4.35,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/feta-ja-mozzarellajuustud/salatijuust-rimi-40-500g/p/808773",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_808773_PCE_EE"
-    },
-    {
      "name": "Salatijuust Rimi 40% 200g",
-     "price": 1.95,
+     "price": 1.39,
      "regular": 1.95,
      "size": 200.0,
      "loose": false,
@@ -10583,6 +10503,28 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_808783_PCE_EE"
+    },
+    {
+     "name": "Kreeka salatijuust Protein Lab 10% 150g",
+     "price": 2.19,
+     "regular": 2.19,
+     "size": 150.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/feta-ja-mozzarellajuustud/kreeka-salatijuust-protein-lab-10-150g/p/818209",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_818209_PCE_EE"
+    },
+    {
+     "name": "Salatijuust Rimi 40% 500g",
+     "price": 4.35,
+     "regular": 4.35,
+     "size": 500.0,
+     "loose": false,
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/feta-ja-mozzarellajuustud/salatijuust-rimi-40-500g/p/808773",
+     "perPiece": false,
+     "until": null,
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_808773_PCE_EE"
     }
    ],
    "barbora": [
@@ -10651,8 +10593,8 @@
    "rimi": [
     {
      "name": "Lillkapsas kg",
-     "price": 2.99,
-     "regular": 2.99,
+     "price": 3.29,
+     "regular": 3.29,
      "size": null,
      "loose": true,
      "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/kapsas/lillkapsas-kg/p/200833",
@@ -10704,15 +10646,15 @@
    ],
    "rimi": [
     {
-     "name": "Kõrvits, kg Eesti",
-     "price": 1.19,
-     "regular": 1.19,
+     "name": "Muskaatkõrvits kg",
+     "price": 1.29,
+     "regular": 1.29,
      "size": null,
      "loose": true,
-     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/korvits-suvikorvits/korvits-kg-eesti/p/980107",
+     "url": "https://www.rimi.ee/epood/ee/tooted/puuviljad-koogiviljad-lilled/juurviljad-ja-koogiviljad/korvits-suvikorvits/muskaatkorvits-kg/p/212564",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_980107_KGM_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_212564_KGM_EE"
     }
    ],
    "barbora": [
@@ -10767,17 +10709,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_992856_PCE_EE"
-    },
-    {
-     "name": "Juust Ricotta 41% Rimi 250g",
-     "price": 1.65,
-     "regular": 1.85,
-     "size": 250.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/mascarpone-ja-ricotta/juust-ricotta-41-rimi-250g/p/817376",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_817376_PCE_EE"
     }
    ],
    "barbora": [
@@ -10804,6 +10735,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://coophaapsalu.ee/wp-content/uploads/2022/07/4740572006036-1.png"
+    },
+    {
+     "name": "Ricotta Fresca Fiordimaso 250g",
+     "price": 1.79,
+     "regular": 1.79,
+     "size": 250.0,
+     "loose": false,
+     "url": "https://coophaapsalu.ee/toode/fiordimaso-ricotta-fresca-250g/",
+     "perPiece": false,
+     "until": null,
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2021/04/8015467000281.png"
     }
    ]
   },
@@ -10846,8 +10788,8 @@
    "rimi": [
     {
      "name": "Pärmi-lehttaigen sügavkülmut. Rimi 500g",
-     "price": 2.59,
-     "regular": 2.59,
+     "price": 2.09,
+     "regular": 2.09,
      "size": 500.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/kulmutatud-toidukaubad/kulmutatud-tainad-ja-kondiitritooted/kulmutatud-tainad/parmi-lehttaigen-sugavkulmut-rimi-500g/p/809660",
@@ -10945,6 +10887,17 @@
    ],
    "barbora": [
     {
+     "name": "Jahutatud broilerimaks WELL DONE,400g",
+     "price": 1.19,
+     "regular": 1.19,
+     "size": 400.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/jahutatud-broilerimaks-well-done-400-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/0000f9e3-14fb-4653-acc4-40977d264ddb_s.png"
+    },
+    {
      "name": "Külmutatud broilerimaks TALLEGG, 500g",
      "price": 1.99,
      "regular": 1.99,
@@ -10986,15 +10939,15 @@
    ],
    "rimi": [
     {
-     "name": "Sea kulinaarne ribi Rakvere kg",
-     "price": 9.99,
-     "regular": 9.99,
+     "name": "Sealiha ribid Rimi jahutatud kg",
+     "price": 4.99,
+     "regular": 8.29,
      "size": null,
      "loose": true,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sealiha/varske-sealiha/sea-kulinaarne-ribi-rakvere-kg/p/202594",
+     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sealiha/varske-sealiha/sealiha-ribid-rimi-jahutatud-kg/p/813304",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_202594_KGM_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_813304_KGM_EE"
     }
    ],
    "barbora": [
@@ -11012,33 +10965,21 @@
    ],
    "coop": [
     {
-     "name": "Sea ribiliha Karni ~0.5-0.7kg v/p",
-     "price": 7.99,
-     "regular": 7.99,
+     "name": "Searibiliha Maks&Moorits ~500g kamaraga",
+     "price": 6.35,
+     "regular": 6.35,
      "size": null,
      "loose": true,
-     "url": "https://coophaapsalu.ee/toode/sea-ribiliha-kg/",
+     "url": "https://coophaapsalu.ee/toode/searibiliha-maksmoorits-500g-kamaraga/",
      "perPiece": false,
      "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/04/579501.png"
+     "image": "https://coophaapsalu.ee/wp-content/uploads/2026/10/171881.png"
     }
    ]
   },
   "seakoot": {
    "selver": [],
-   "rimi": [
-    {
-     "name": "Seajalad, jahutatud Rimi Smart, kg",
-     "price": 0.99,
-     "regular": 1.19,
-     "size": null,
-     "loose": true,
-     "url": "https://www.rimi.ee/epood/ee/tooted/liha--ja-kalatooted/sealiha/varske-sealiha/seajalad-jahutatud-rimi-smart-kg/p/813830",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_813830_KGM_EE"
-    }
-   ],
+   "rimi": [],
    "barbora": [
     {
      "name": "Külmutatud sea tagajalad NÕO,kg",
@@ -11093,15 +11034,15 @@
    ],
    "rimi": [
     {
-     "name": "Ananassitükid siirupis Rimi 825g/490g",
-     "price": 2.75,
-     "regular": 2.75,
+     "name": "Ananassiviilud siirupis Rimi 825g/490g",
+     "price": 2.59,
+     "regular": 2.99,
      "size": 490.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/magusad-hoidised/puuviljad-ja-marjad/ananassitukid-siirupis-rimi-825g-490g/p/811649",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/magusad-hoidised/puuviljad-ja-marjad/ananassiviilud-siirupis-rimi-825g-490g/p/811650",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_811649_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_811650_PCE_EE"
     },
     {
      "name": "Ananassitükid mahlas Salling 567g/340g",
@@ -11245,7 +11186,7 @@
    "rimi": [
     {
      "name": "Võileivasai Balviten gluteenivaba 190g",
-     "price": 1.59,
+     "price": 1.79,
      "regular": 1.79,
      "size": 190.0,
      "loose": false,
@@ -11392,7 +11333,19 @@
    ]
   },
   "gvkaer": {
-   "selver": [],
+   "selver": [
+    {
+     "name": "Gluteenivabad suured täisterakaerahelbed, ELOVENA, 500 g",
+     "price": 3.39,
+     "regular": 3.39,
+     "size": 500.0,
+     "loose": false,
+     "url": "https://www.selver.ee/gluteenivabad-suured-taisterakaerahelbed-elovena-500-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://www.selver.ee/img/200/200/resize/6/4/6411200111351.jpg"
+    }
+   ],
    "rimi": [],
    "barbora": [
     {
@@ -11546,7 +11499,7 @@
    "rimi": [
     {
      "name": "Kaera köögikreem Tere Deary 250ml",
-     "price": 1.19,
+     "price": 1.49,
      "regular": 1.49,
      "size": 250.0,
      "loose": false,
@@ -11569,19 +11522,7 @@
      "image": "https://cdn.barbora.ee/products/4af48b7f-4a8c-4d07-b890-046a93ba56d8_s.png"
     }
    ],
-   "coop": [
-    {
-     "name": "Kaera köögikreem 15% Tere Deary 250ml kõrgkuumut.",
-     "price": 1.39,
-     "regular": 1.39,
-     "size": 250.0,
-     "loose": false,
-     "url": "https://coophaapsalu.ee/toode/tere-kaera-koogikreem-15-250ml/",
-     "perPiece": false,
-     "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/11/4740036014676-1.png"
-    }
-   ]
+   "coop": []
   },
   "taimjogurt": {
    "selver": [
@@ -11653,6 +11594,17 @@
    ],
    "barbora": [
     {
+     "name": "Gouda maitse viilud GOURMET GREEN, 150g",
+     "price": 2.29,
+     "regular": 2.29,
+     "size": 150.0,
+     "loose": false,
+     "url": "https://barbora.ee/p/gouda-maitse-viilud-gourmet-green-150-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://cdn.barbora.ee/products/af5b3f20-4432-469b-83ce-62f2e8593fe5_s.png"
+    },
+    {
      "name": "Võileivaviilud suitsutatud VIOLIFE,100g",
      "price": 2.59,
      "regular": 2.59,
@@ -11681,17 +11633,6 @@
   "taimfraiche": {
    "selver": [
     {
-     "name": "Fermenteeritud maitsestamata kaerakreem laktoosivaba, FRIENDLY VIKING´S, 200 g",
-     "price": 1.59,
-     "regular": 2.02,
-     "size": 200.0,
-     "loose": false,
-     "url": "https://www.selver.ee/fermenteeritud-maitsestamata-kaerakreem-laktoosivaba-friendly-viking-s-200-g",
-     "perPiece": false,
-     "until": null,
-     "image": "https://www.selver.ee/img/200/200/resize/6/4/6408659990361.jpg"
-    },
-    {
      "name": "Kaerakreem originaal, gluteenivaba, ODDLYGOOD, 250 g",
      "price": 2.09,
      "regular": 2.09,
@@ -11701,6 +11642,17 @@
      "perPiece": false,
      "until": null,
      "image": "https://www.selver.ee/img/200/200/resize/6/4/6430081491482.jpg"
+    },
+    {
+     "name": "Fermenteeritud maitsestamata kaerakreem laktoosivaba, FRIENDLY VIKING´S, 200 g",
+     "price": 2.02,
+     "regular": 2.02,
+     "size": 200.0,
+     "loose": false,
+     "url": "https://www.selver.ee/fermenteeritud-maitsestamata-kaerakreem-laktoosivaba-friendly-viking-s-200-g",
+     "perPiece": false,
+     "until": null,
+     "image": "https://www.selver.ee/img/200/200/resize/6/4/6408659990361.jpg"
     }
    ],
    "rimi": [],
@@ -11964,15 +11916,15 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_802409_PCE_EE"
     },
     {
-     "name": "Tume šokolaad 47% Karl Fazer 180g",
-     "price": 2.99,
-     "regular": 2.99,
-     "size": 180.0,
+     "name": "Tume šokolaad 70% Kalev Bitter 190g",
+     "price": 5.55,
+     "regular": 5.55,
+     "size": 190.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/maiustused-ja-snakid/sokolaad/tume-sokolaad/tume-sokolaad-47-karl-fazer-180g/p/1022161",
+     "url": "https://www.rimi.ee/epood/ee/tooted/maiustused-ja-snakid/sokolaad/tume-sokolaad/tume-sokolaad-70-kalev-bitter-190g/p/1021259",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1022161_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_1021259_PCE_EE"
     }
    ],
    "barbora": [
@@ -12039,7 +11991,7 @@
     },
     {
      "name": "Mandlijahu, UMAMI, 300 g",
-     "price": 8.53,
+     "price": 6.39,
      "regular": 8.53,
      "size": 300.0,
      "loose": false,
@@ -12052,8 +12004,8 @@
    "rimi": [
     {
      "name": "Mandlijahu Salling 150g",
-     "price": 2.89,
-     "regular": 2.89,
+     "price": 2.19,
+     "regular": 2.45,
      "size": 150.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/jahu-ja-jahusegud/muud-jahud-ja-tarklis/mandlijahu-salling-150g/p/816816",
@@ -12169,17 +12121,6 @@
      "perPiece": false,
      "until": null,
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_804360_PCE_EE"
-    },
-    {
-     "name": "Rosinad Arimex 500g",
-     "price": 2.89,
-     "regular": 2.89,
-     "size": 500.0,
-     "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/maiustused-ja-snakid/kuivatatud-puuviljad-ja-pahklid/kuivatatud-puuviljad-ja-marjad/rosinad-arimex-500g/p/147065",
-     "perPiece": false,
-     "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_147065_PCE_EE"
     }
    ],
    "barbora": [
@@ -12394,8 +12335,8 @@
    "coop": [
     {
      "name": "Mandlid Hüva 800g",
-     "price": 11.99,
-     "regular": 11.99,
+     "price": 12.99,
+     "regular": 12.99,
      "size": 800.0,
      "loose": false,
      "url": "https://coophaapsalu.ee/toode/huva-mandlid-800g/",
@@ -12954,7 +12895,7 @@
    "rimi": [
     {
      "name": "Kondenspiim suhkruga Rimi 397g",
-     "price": 1.99,
+     "price": 1.79,
      "regular": 1.99,
      "size": 397.0,
      "loose": false,
@@ -13116,7 +13057,7 @@
    "rimi": [
     {
      "name": "Datlid kivideta Arimex Premium 300g",
-     "price": 2.69,
+     "price": 1.89,
      "regular": 2.69,
      "size": 300.0,
      "loose": false,
@@ -13355,8 +13296,8 @@
    "rimi": [
     {
      "name": "Toorjuust Rimi 150g",
-     "price": 0.99,
-     "regular": 1.35,
+     "price": 1.25,
+     "regular": 1.25,
      "size": 150.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/maardejuustud-toorjuustud-suitsujuustud/toorjuust-rimi-150g/p/808713",
@@ -13365,15 +13306,15 @@
      "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_808713_PCE_EE"
     },
     {
-     "name": "Toorjuust Piimameister Otto 400g",
-     "price": 2.69,
-     "regular": 3.49,
+     "name": "Toorjuust köögi laktoosivaba Farmi 400g",
+     "price": 3.45,
+     "regular": 3.45,
      "size": 400.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/maardejuustud-toorjuustud-suitsujuustud/toorjuust-piimameister-otto-400g/p/916725",
+     "url": "https://www.rimi.ee/epood/ee/tooted/piimatooted-munad-juust/juust/maardejuustud-toorjuustud-suitsujuustud/toorjuust-koogi-laktoosivaba-farmi-400g/p/281289",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_916725_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_281289_PCE_EE"
     }
    ],
    "barbora": [
@@ -13677,15 +13618,15 @@
    ],
    "rimi": [
     {
-     "name": "Seljanka Kodune Põltsamaa 530g",
-     "price": 4.49,
-     "regular": 4.49,
+     "name": "Seljanka kodune Salvest 530g",
+     "price": 3.59,
+     "regular": 3.59,
      "size": 530.0,
      "loose": false,
-     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/supid/seljanka-kodune-poltsamaa-530g/p/171056",
+     "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/supid/seljanka-kodune-salvest-530g/p/110213",
      "perPiece": false,
      "until": null,
-     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_171056_PCE_EE"
+     "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,q_auto:low,w_200/d_ecommerce:backend-fallback.png/MAT_110213_PCE_EE"
     }
    ],
    "barbora": [
@@ -13797,8 +13738,8 @@
    "rimi": [
     {
      "name": "Hernesupp suitsulihaga Põltsamaa 530g",
-     "price": 2.89,
-     "regular": 2.89,
+     "price": 3.39,
+     "regular": 3.39,
      "size": 530.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/supid/hernesupp-suitsulihaga-poltsamaa-530g/p/128003",
@@ -13938,8 +13879,8 @@
    "rimi": [
     {
      "name": "Hapukapsasupp suitsulihaga Põltsamaa 530g",
-     "price": 3.09,
-     "regular": 3.09,
+     "price": 3.69,
+     "regular": 3.69,
      "size": 530.0,
      "loose": false,
      "url": "https://www.rimi.ee/epood/ee/tooted/kauasailivad-toidukaubad/konserveeritud-koogiviljad/supid/hapukapsasupp-suitsulihaga-poltsamaa-530g/p/128639",
@@ -14222,17 +14163,6 @@
     }
    ],
    "coop": [
-    {
-     "name": "Pilaff Põltsamaa 520g",
-     "price": 3.79,
-     "regular": 3.79,
-     "size": 520.0,
-     "loose": false,
-     "url": "https://coophaapsalu.ee/toode/pilaff-520g/",
-     "perPiece": false,
-     "until": null,
-     "image": "https://coophaapsalu.ee/wp-content/uploads/2020/09/4740029061595-1.png"
-    },
     {
      "name": "Pilaff Salvest 530g sealihaga",
      "price": 3.89,
