@@ -201,28 +201,114 @@ def rimi(query):
 
 
 # ---------------------------------------------------------------- Barbora (Maxima)
-def _walk_inventories(o, acc):
+def _walk_inventories(o, acc, visited=None):
+    if visited is None:
+        visited = set()
+    if isinstance(o, (dict, list)):
+        if id(o) in visited:  # turbo-streamis võib sama objekt olla mitmes kohas
+            return
+        visited.add(id(o))
     if isinstance(o, dict):
         for k, v in o.items():
             if k == "inventories" and isinstance(v, list):
                 acc.extend(x for x in v if isinstance(x, dict))
             else:
-                _walk_inventories(v, acc)
+                _walk_inventories(v, acc, visited)
     elif isinstance(o, list):
         for v in o:
-            _walk_inventories(v, acc)
+            _walk_inventories(v, acc, visited)
+
+
+def _enqueued_stream(t):
+    """React Router 7 lehe andmed: kõik streamController.enqueue("...") tükid ühe tekstina."""
+    parts = []
+    for m in re.finditer(r'streamController\.enqueue\(', t):
+        s = m.end()
+        if s >= len(t) or t[s] != '"':
+            continue
+        j = s + 1
+        while True:
+            k = t.find('"', j)
+            if k < 0:
+                break
+            p, bs = k - 1, 0
+            while t[p] == "\\":
+                bs += 1
+                p -= 1
+            if bs % 2 == 0:
+                break
+            j = k + 1
+        if k > 0:
+            parts.append(json.loads(t[s:k + 1]))
+    return "".join(parts)
+
+
+def _turbo_roots(stream):
+    """turbo-stream lahti: kõik väärtused on ühes massiivis, objekt on {"_<võtme indeks>": <väärtuse
+    indeks>}, massiiv on indeksite loend, negatiivne arv on null, undefined jne. Esimene rida on
+    algandmed, read P<id>:[...] lisavad samasse massiivi hiljem saabunud osad."""
+    values, cache = [], {}
+
+    def h(i):
+        if i < 0:
+            return None
+        if i in cache:
+            return cache[i]
+        v = values[i]
+        if isinstance(v, list):
+            if v and isinstance(v[0], str):  # tüübiga väärtus (kuupäev, lubadus jne), meil pole vaja
+                cache[i] = None
+                return None
+            arr = []
+            cache[i] = arr
+            arr.extend(None if n == -1 else h(n) for n in v)
+            return arr
+        if isinstance(v, dict):
+            obj = {}
+            cache[i] = obj
+            for key, n in v.items():
+                obj[h(int(key[1:]))] = h(n)
+            return obj
+        cache[i] = v
+        return v
+
+    first = True
+    for line in stream.split("\n"):
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            if first and line.startswith("["):
+                first = False
+                values.extend(json.loads(line))
+                yield h(0)
+            elif line[:1] == "P" and ":" in line:
+                data = json.loads(line[line.index(":") + 1:])
+                if isinstance(data, list) and data:
+                    start = len(values)
+                    values.extend(data)
+                    yield h(start)
+                elif isinstance(data, int):
+                    yield h(data)
+        except (ValueError, IndexError, KeyError, TypeError, RecursionError):
+            continue
+
+
+def _barbora_inventories(t):
+    items = []
+    i = t.find("window.__remixContext = ")
+    if i >= 0:  # vana leht (Remix, kuni 13.12.2026)
+        j = t.find(";</script>", i)
+        _walk_inventories(json.loads(t[i + len("window.__remixContext = "):j]), items)
+        return items
+    for root in _turbo_roots(_enqueued_stream(t)):  # React Router 7 (alates 14.12.2026)
+        _walk_inventories(root, items)
+    return items
 
 
 def barbora(query):
-    url = "https://barbora.ee/otsing?q=" + urllib.parse.quote(query)
-    t = http_get(url)
-    i = t.find("window.__remixContext = ")
-    if i < 0:
-        return []
-    j = t.find(";</script>", i)
-    ctx = json.loads(t[i + len("window.__remixContext = "):j])
-    items = []
-    _walk_inventories(ctx, items)
+    url = "https://barbora.ee/search?q=" + urllib.parse.quote(query)
+    items = _barbora_inventories(http_get(url))
     out, seen = [], set()
     for it in items:
         if it.get("status") != "active":
