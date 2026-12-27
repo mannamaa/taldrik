@@ -19,7 +19,7 @@ Väljad:
 # Valmistoidud, mille nimes on tooraine. Kehtib enamikule toorainetele.
 READY = (r"valmistoit|valmis|supp\b|supi\b|kaste\b|kastmes|salat\b|pirukas|pirukad|pelmeen|kotlet|pihv|burger|"
          r"rullis|vorm\b|hautis|praad\b|pitsa|pizza|lasanje kaste|krõps|chips|snäkk|snack|koera|kassi|lemmikl|"
-         r"beebi|lapse|püree|smuuti|jook\b|joogi\b|mahl\b")
+         r"beebi|lapse|püree|smuuti|jook\b|joogi\b|mahl\b|nektar\b")
 
 I = []
 
@@ -41,13 +41,13 @@ ing("kanafilee", "Kana rinnafilee", "g", "liha", 110, 23,
     r"marin|maitsest|grill|suitsu|keedu|keedetud|sous|vide|kebab|vürts|paneer|nugget|šašlõk|šnitsel|minutipihv|"
     r"aasia|bbq|teriyaki|küpsetatud|praetud|ahjus|sink|vorst|kalkun|kalk\.|pardi|viil|tükid kastmes|lõhe|kala|sea|"
     r"veise|kõrvits|tikka|tandoori|pesto|mesi|sinep|küüslaugu|sidruni|ürdi|paprika|karri|toorjuust|juust|"
-    r"chicken|kintsu|reie|koiv|tiiva|hakkliha|jogurt|mar\.|sriracha|majo|magus|hapu|nagits", (300, 2600))
+    r"chicken|kintsu|reie|koiv|tiiva|hakkliha|sült|jogurt|mar\.|sriracha|majo|magus|hapu|nagits", (300, 2600))
 ing("kanakoivad", "Kanakoivad", "g", "liha", 150, 14,
     ["broileri koivad", "broileri poolkoivad", "kanakoivad", "broileri kintsud"],
     [r"broiler|br\.|kana|jah\.", r"koib|koiva|kintsu|reie|sääre|trummi|poolkoib"],
     r"marin|maitsest|grill|suitsu|bbq|filee|praetud|küpsetatud|kebab|vürts|ahju|keedu|keedetud|sous|šašlõk|"
     r"tiiva|kalkun|pardi|karri|mesi|sinep|küüslaugu|paprika|tikka|teriyaki|chili|tšilli|kana-|mar\.|"
-    r"kintsuliha|kondita|ilma kondita|fileeritud", (400, 3200))
+    r"kintsuliha|kondita|ilma kondita|fileeritud|hakk", (400, 3200))
 ing("sealiha", "Sealiha (kaela- või abaliha)", "g", "liha", 230, 17,
     ["sea kaelakarbonaad", "sea abatükk", "sealiha guljašš", "sea kaelaliha", "sea abaliha", "sealiha tükid"],
     [r"sea|sealiha", r"kaela|aba|guljašš|gulja|tükid|tükk|kuubik|abaliha|kaelaliha|praetükk|hautis"],
@@ -55,10 +55,12 @@ ing("sealiha", "Sealiha (kaela- või abaliha)", "g", "liha", 230, 17,
     r"süda|jalg|kõrv|saba|kont|praetud|küpsetatud|ahju|seljanka|herne|konserv|veise|lamba|kana|broiler|"
     r"kalkun|sous|vide|kebab|vürts|küüslaugu|sinep|mesi|karri|paprika|õlu|õlles|tšilli|chili|tikka|rull|"
     r"seakaela\s*viil|steik|kotlet|pihvid|šnitsel|šnitsl|pelmeen|klops|sibula", (300, 3200))
+# M.V.Wool on kalatootja: "Kuumsuitsu ribid Wool" on Rimis kuumsuitsukalade osakonnas
 ing("suitsuliha", "Suitsuliha (ribi, koot, kont)", "g", "liha", 280, 15,
     ["suitsuribi", "suitsukoot", "suitsuliha", "suitsukont", "seljanka komplekt", "suitsutatud ribi"],
     [r"suitsu|suits\.|seljanka", r"ribi|koot|kont|liha|kintsu|seljanka|kaela|kõhu|supikogu"],
-    r"hernes|herned|hallid|vorst|sink|peekon|viiner|juust|kala|lõhe|räim|forell|makrell|kana|broiler|kalkun|"
+    r"verikäk|suitsulihaga|\bwool\b|hernes|herned|hallid|vorst|sink|peekon|viiner|juust|kala|lõhe|räim|forell|"
+    r"makrell|kana|broiler|kalkun|"
     r"pasteet|konserv|kapsas|mulgi|hautis|toorjuust|sea\s*ja\s*veise|veise|pardi|lamba|"
     r"seljanka(?!.*komplekt)|grill|kebab|krõbe|marin|maitsest|br\.|broil", (250, 2500))
 ing("peekon", "Peekon", "g", "liha", 400, 13,
@@ -118,7 +120,7 @@ ing("koor", "Toiduvalmistamise koor", "ml", "piim", 170, 2.6,
     r"spray|sprei|vahusta|toorjuust|juustu", (150, 1100), loose=False)
 ing("void", "Või", "g", "piim", 740, 0.6,
     ["või 82%", "või", "talu või"], [r"(^|[\s,])või\b"],
-    r"võie|võileib|määre|margariin|toorjuust|maitse|küüslaugu|ürdi|sulatatud|ghee|kreem|kook|küpsis|sai\b|"
+    r"võie|võileib|määre|margariin|toorjuust|maitse|küüslaugu|ür[dt]i|sulatatud|ghee|kreem|kook|küpsis|sai\b|"
     r"croissant|kakao|šokolaadi|shea|kakaovõi|maapähkli|mandli|kookos|päevalille|taim|vegan|õli|seemne|"
     r"pähkli|kaste|mesi|leiva|praadimis|kartuli|pasta|riis|tatar|kalja|pannkoogi|puder|laktoosivaba|küüsl", (150, 600), loose=False)
 ing("juust", "Juust (Eesti, Gouda, riivjuust)", "g", "piim", 350, 25,
@@ -182,10 +184,10 @@ ing("musli", "Müsli", "g", "kuiv", 380, 9,
     r"batoon|baton|jogurt|kook|küpsis|kreem|kotike|portsjon|lapse|beebi|šokolaadi|šokolaad|kakao|"
     r"proteiin|valgu|keto|suhkruvaba|gluteenivaba", (300, 1600), loose=False)
 ing("riis", "Riis", "g", "kuiv", 350, 7,
-    ["riis", "pikateraline riis", "ümarateraline riis"], [r"riis"],
+    ["riis", "pikateraline riis", "ümarateraline riis"], [r"(?<!b)riis\b"],
     r"riisipuder|puder|jahu|manna|nuudl|paber|vahvl|kook|piim|äädikas|keedu|keedetud|kotike|keedukot|portsjon|"
     r"risotto|sushi|metsik|pruun|täistera|must\b|punane|arborio|paella|mikro|pilaf|plov|maitsestatud|"
-    r"köögivilja|galet|helbed|riisihelbed|kreem|vahvel|krõbe|kana|liha|karri|aurutatud\s*riis\s*\d+x|"
+    r"köögivilja|galet|helbe|riisika|kreem|vahvel|krõbe|kana|liha|karri|aurutatud\s*riis\s*\d+x|"
     r"\d+\s*x\s*\d+|kiirkeedu|kiir|riisijook|krõps", (400, 5100), loose=False)
 ing("tatar", "Tatar", "g", "kuiv", 340, 12,
     ["tatar", "tatrakruup"], [r"tatar|tatra"],
@@ -397,9 +399,9 @@ ing("seened", "Šampinjonid", "g", "puu", 22, 3,
     r"metsaseen|viilutatud\s*konserv|tervena\s*konserv|kastmes|koorese|mahe|bio\b|organic|soolvees|vees\b|marin|"
     r"seenekaste|vürts", (200, 2100))
 ing("banaan", "Banaan", "g", "puu", 60, 0.8,
-    ["banaan", "banaanid"], [r"^(\S+\s+)?banaan"],
-    r"krõps|kuivatatud|chips|snäkk|jogurt|smuuti|püree|kook|leib|sai\b|batoon|kohuke|jäätis|šokolaad|mahl|"
-    r"pulber|beebi|lapse|vahv|kreem|liköör|maitse|minibanaan|baby|mini\b|keedubanaan|plantain|plaatan|"
+    ["banaan", "banaanid"], [r"^(\S+\s+)?banaan(id)?\b"],
+    r"krõps|helbed|kuivatatud|chips|snäkk|jogurt|smuuti|püree|kook|leib|sai\b|batoon|kohuke|jäätis|šokolaad|"
+    r"mahl|pulber|beebi|lapse|vahv|kreem|liköör|maitse|minibanaan|baby|mini\b|keedubanaan|plantain|plaatan|"
     r"roheline|punane|mahe|bio\b|organic|fairtrade\s*mini", (500, 3100))
 ing("oun", "Õun", "g", "puu", 48, 0.3,
     ["õun", "õunad"], [r"^õun(ad)?\b"],
@@ -443,7 +445,8 @@ ing("kinoa", "Kinoa", "g", "kuiv", 368, 14,
     loose=False)
 ing("spinat", "Spinat (värske)", "g", "puu", 23, 2.9,
     ["spinat", "beebispinat", "värske spinat"], [r"spinat"],
-    r"külm|sügavkülm|hakitud|portsjonid|härmavili|potis|kreem|koore|pasta|pesto|juust|pirukas|lasanje|smuuti|"
+    r"mahl|jook|külm|sügavkülm|hakitud|portsjonid|härmavili|potis|kreem|koore|pasta|pesto|juust|pirukas|lasanje|"
+    r"smuuti|"
     r"supp|kaste|seemne|seemned|segu|rukola|kotlet|tortilla|wrap|leib|sai\b|ravioli|ravioolid|tortellini|"
     r"omlett|krõps|pulber|mini\b|mahe|bio\b|eco\b|organic|kartuli|riisi|kana|lõhe|pannkoo|püree|pür\.|"
     r"\d+\s*k\b|\d\+|kringel|stritsel|müsli|koera|kassi|filotaig|võileib", (60, 1100), ready=False)
@@ -523,7 +526,7 @@ ing("parm", "Pärm", "g", "kuiv", 100, 12,
     ready=False)
 ing("sulajuust", "Sulatatud juust", "g", "piim", 260, 12,
     ["sulatatud juust", "sulajuust"], [r"sulatatud\s*juust|sulajuust|sul\.\s*juust"],
-    r"kreveti|seene|singi|vorsti|peekoni|ürdi|tilli|paprika|tšilli|chili|krabi|lõhe|kala|kana|viilud|viil\b|"
+    r"krevet|seene|singi|vorsti|peekoni|ürdi|tilli|paprika|tšilli|chili|krabi|lõhe|kala|kana|viilud|viil\b|"
     r"kolmnurk|batoon|kreeker|šokolaadi|vanilli|mini\b|pulgad|sibula|juustu-|küüslaugu|tomati|oliivi|trühvli|"
     r"maitseline|vorst|grill", (100, 800))
 
@@ -589,7 +592,7 @@ ing("seller", "Varsseller", "g", "puu", 16, 0.7,
 ing("oliivid", "Oliivid (kivideta)", "g", "kons", 140, 1,
     ["oliivid kivideta", "mustad oliivid", "rohelised oliivid"], [r"oliiv"],
     r"õli|pasta|tapenaad|määre|leib|sai\b|krõps|täidisega|täidetud|anšoov|küüslaugu|tšilli|chili|marinaad|segu|salat|"
-    r"pitsa|kreem|dip|kividega|kivid\b|seep|kosmeet|majonees|provansaal",
+    r"pitsa|kreem|dip|kividega|kiviga|kivid\b|seep|kosmeet|majonees|provansaal",
     (100, 1000), loose=False, drained=True)
 
 # ---------------------------------------------------------------- Uued klassikud ja retseptide 2. partii (7.11.2026)
@@ -637,7 +640,7 @@ ing("kaalikas", "Kaalikas", "g", "puu", 37, 1.1,
 ing("seakarbonaad", "Sea välisfilee (karbonaad)", "g", "liha", 140, 21,
     ["sea välisfilee", "seakarbonaad", "sea karbonaad", "karbonaad"],
     [r"välisfilee|karbonaad|seljatükk|seljaliha", r"sea|välisfilee|karbonaad"],
-    r"kaela|veise|kana|broiler|kalkun|lamba|marin|maitsest|grill|suitsu|šašlõk|bbq|paneer|šnitsel|šnitsl|keedu|"
+    r"kaela|veise|kana|broiler|kalkun|lamba|marin|maitsest|grill|suitsu|šašlõk|bbq|paneer|[šs]nitsel|šnitsl|keedu|"
     r"praetud|küpsetatud|ahju|kotlet|vürts|küüslaugu|sinepi|mee\b|mesi|karri|paprika|kastmes|sous|vide|sink|"
     r"vorst|rull|täidetud|kondiga|luuga|kotlett|pihv|külmutatud|kebab|ürdi|pipra|kamaraga", (300, 2600))
 ing("kanakintsuliha", "Kana kintsuliha (kondita)", "g", "liha", 140, 19,
@@ -706,7 +709,8 @@ ing("maapahklid", "Maapähklid (röstitud)", "g", "kuiv", 585, 25,
     ["maapähklid", "röstitud maapähklid", "soolatud maapähklid"], [r"maapähkl|maa\s*pähkl"],
     r"või\b|võie|pasta|kreem|batoon|baton|šokolaad|kommi|kompvek|glasuur|mee\b|meega|mesi|karamell|kook|küpsis|"
     r"jäätis|krõps|chips|segu|pähklisegu|rosina|kassi|koera|lind|linnu|tihase|õli|jahu|valgu|proteiin|wasabi|"
-    r"tšilli|chili|paprika|grill|bbq|kastmes|kaste|koores|koorega|koortega|kooreta\s*ja|dražee|jogurti|kakao|vürts|maitsest|"
+    r"tšilli|chili|paprika|grill|bbq|kastmes|kaste|koores|koorega|koortega|kooreta\s*ja|dražee|jogurti|kakao|"
+    r"vürts|mait(?!sestamata)|krõb|juust|sibul|hapuk|kaneel|cheddar|cheese|halvaa|"
     r"müsli|maapähklikr",
     (100, 1100), loose=False)
 ing("punasedoad", "Punased oad (konserv)", "g", "kons", 90, 6,
@@ -780,7 +784,7 @@ ing("kuskuss", "Kuskuss", "g", "kuiv", 360, 13,
     r"pärl|israeli|segu", (250, 1100), loose=False)
 ing("pesto", "Basiilikupesto", "g", "kons", 450, 5,
     ["pesto", "basiilikupesto", "pesto genovese"], [r"pesto"],
-    r"punane|rosso|tomati|päikesekuivatatud|vegan|küüslaugu|kõrvitsa|karulaugu|spinati|krõps|leib|sai\b|"
+    r"tilli|punane|rosso|tomati|päikesekuivatatud|vegan|küüslaugu|kõrvitsa|karulaugu|spinati|krõps|leib|sai\b|"
     r"pasta\b|pitsa|pizza|kana|juust|kreeker|ravioli|tortell|gnocchi|salat|pähkli|rukola|lehtkapsa|kale|"
     r"avokaado|herne|peedi|tšilli|chili|mini\b|määre|võileiva|karul", (90, 600), loose=False, ready=False)
 ing("feta", "Fetajuust", "g", "piim", 260, 15,
@@ -857,7 +861,7 @@ ing("gvkaer", "Gluteenivabad kaerahelbed", "g", "kuiv", 370, 13,
     r"portsjon|karbis|topsis|näkileib|vahepala", (300, 1100), loose=False, ready=False)
 ing("tamari", "Tamari (gluteenivaba sojakaste)", "ml", "kons", 70, 10,
     ["tamari", "tamari sojakaste", "gluteenivaba sojakaste"],
-    [r"tamari|gluteenivaba\s*soja|soja\w*\s*gluteenivaba"],
+    [r"tamari\b|gluteenivaba\s*soja|soja\w*\s*gluteenivaba"],
     r"marinaad|teriyaki|wok|magus|sweet|küüslaugu|tšilli|chili|seesami|ingveri|vähendatud", (100, 1100),
     loose=False, ready=False)
 # ainult gluteenivabaks märgitud: tavalistes maisitortillades on sageli ka nisujahu

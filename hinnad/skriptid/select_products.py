@@ -88,10 +88,26 @@ def size_in_unit(p, ing):
     return None
 
 
+# Poed lühendavad töötlemist ("Marin.tük.suvikõrvits", "poolkoib kuumsuits.", "S/K seavälisfilee"), aga välistavad
+# filtrid ingredients.py on tervete sõnadega. Välistamisel kirjutatakse lühend lahti, siis kehtib filter ka sellele.
+ABBREV = [(re.compile(rx, re.I), full) for rx, full in (
+    (r"\b(kuum|külm)?suit(?:s|sut|sutat)?\.", r"\1suitsutatud "),
+    (r"\bkülms\.", "külmsuitsutatud "),
+    (r"\bs/k\b", "suitsu-keedu"),
+    (r"\bmar(?:in|ineer|ineerit)?\.", "marineeritud "),
+)]
+
+
 def normalize(name):
     """Coop kirjutab š ja ž asemel sh ja zh ("Ketshup", "Shampinjonid", "tshilli")."""
     return (name.replace("sh", "š").replace("Sh", "Š").replace("SH", "Š")
             .replace("zh", "ž").replace("Zh", "Ž"))
+
+
+def spelled_out(name):
+    for rx, full in ABBREV:
+        name = rx.sub(full, name)
+    return name
 
 
 def check(p, ing):
@@ -103,9 +119,12 @@ def check(p, ing):
         if not re.search(rx, name, re.I):
             return False, "puudub " + rx[:30], None
     if ing["ex"]:
-        m = re.search(ing["ex"], name, re.I)
+        m = re.search(ing["ex"], name, re.I) or re.search(ing["ex"], spelled_out(name), re.I)
         if m:
             return False, "välistatud '" + m.group(0) + "'", None
+    # värske puu- ja köögivili ei ole kunagi liitrites: "Nektar banaani 1l", "Mahl spinati, piparmündi 250ml"
+    if ing["section"] == "puu" and (p.get("sunit") == "ml" or re.search(r"\d\s*(ml|cl|dl|l)\b", name, re.I)):
+        return False, "jook, mitte värske vili", None
     if p.get("price") is None or p["price"] <= 0:
         return False, "hind puudub", None
     if p.get("loose"):
