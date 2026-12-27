@@ -99,8 +99,8 @@ def parse_size(text):
 
 
 def product(name, price, regular=None, card=None, size=None, sunit=None, loose=False,
-            kgprice=None, url=None, perpiece=False, until=None, image=None):
-    return {
+            kgprice=None, url=None, perpiece=False, until=None, image=None, dept=None):
+    d = {
         "name": re.sub(r"\s+", " ", html.unescape(name or "")).strip(),
         "price": round(price, 2) if price is not None else None,
         "regular": round(regular if regular is not None else price, 2) if price is not None else None,
@@ -111,6 +111,9 @@ def product(name, price, regular=None, card=None, size=None, sunit=None, loose=F
         # väike tootepilt (ostunimekirja reale ja "Leia see pakk")
         "image": image,
     }
+    if dept:  # poe osakond, kui otsing selle annab (Maxima): valikureeglite jaoks, hinnafaili ei lähe
+        d["dept"] = dept
+    return d
 
 
 # ---------------------------------------------------------------- Selver
@@ -332,22 +335,23 @@ def barbora(query):
         loose = (it.get("unit") or {}).get("type") == "kg"
         link = "https://barbora.ee/p/" + (it.get("url") or "")
         img = it.get("image") if isinstance(it.get("image"), str) else None
+        dept = it.get("categoryPathUrl") if isinstance(it.get("categoryPathUrl"), str) else None
         if loose:
             # Kaalukaubal on kilohind comparativeUnit.price, kampaania korral arvuta tavahinna suhe
             ratio = (regular / price) if price else 1.0
             if card is not None and promo and promo.get("oldPrice"):
                 kg = kgprice * (num(promo.get("oldPrice")) / card) if card else kgprice
-                out.append(product(name, kg, kg, kgprice, None, None, True, kg, link, image=img))
+                out.append(product(name, kg, kg, kgprice, None, None, True, kg, link, image=img, dept=dept))
             else:
                 out.append(product(name, kgprice, (kgprice or 0) * ratio, None, None, None, True, kgprice, link,
-                                   image=img))
+                                   image=img, dept=dept))
             continue
         size, sunit = parse_size(name)
         if size is None and kgprice and cu.get("type") in ("kg", "l") and price:
             size = round(price / kgprice * 1000)
             sunit = "g" if cu.get("type") == "kg" else "ml"
         perpiece = size is None and re.search(r"\btk\b", name, re.I) is not None
-        out.append(product(name, price, regular, card, size, sunit, False, kgprice, link, perpiece, image=img))
+        out.append(product(name, price, regular, card, size, sunit, False, kgprice, link, perpiece, image=img, dept=dept))
     return out
 
 

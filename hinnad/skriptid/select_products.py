@@ -110,6 +110,18 @@ def spelled_out(name):
     return name
 
 
+# Võõras allergeen toote nimes: "oliivid krevetiga", "oliivid mandlitega", "lõhetasku mozzarellaga". Äpi allergiamärgid käivad
+# tooraine, mitte üksiku toote kohta, seega ei tohi selline toode valikusse jõuda. Teine väli: toorained, mis ise seda sisaldavad.
+FOREIGN = [(re.compile(rx, re.I), ok) for rx, ok in (
+    (r"krevet|krabi|tuunikal|lõhe|heering|räim|anšoov|sardiin|makrell|surimi|mereann|kalmaar|merikarb|kalafil|kalapulg|\bkala(ga)?\b",
+     {"kalafilee", "kalapulgad", "krevetid", "tuunikala", "lohefilee", "kilu", "heeringas", "raim", "tursafilee",
+      "sinimerekarbid", "kalakaste"}),
+    (r"mandl|mandel|sarapuu|pistaats|kašu|pekan|pähkl(?!inäpp)|pähk\.",  # Pähklinäpp on kuivatatud puuviljade ja seemnete tootja
+     {"pahklid", "mandlid", "sarapuupahklid", "maapahklid", "mandlijahu", "musli", "pesto"}),
+    (r"seesam", {"seesam", "tahini", "burgerisaiad"}),
+)]
+
+
 def check(p, ing):
     """Tagastab (sobib, põhjus, suurus)."""
     name = normalize(p["name"])
@@ -122,6 +134,14 @@ def check(p, ing):
         m = re.search(ing["ex"], name, re.I) or re.search(ing["ex"], spelled_out(name), re.I)
         if m:
             return False, "välistatud '" + m.group(0) + "'", None
+    # Maxima "Lõhefilee, 240g" on konservikarp (omas mahlas): nimi seda ei ütle, osakond ütleb
+    dept = p.get("dept") or ""
+    if "puhastustarbed" in dept or ("kalakonserv" in dept and ing["id"] != "tuunikala"):
+        return False, "vale osakond " + dept.rsplit("/", 1)[-1], None
+    for rx, ok in FOREIGN:
+        m = None if ing["id"] in ok else rx.search(name)
+        if m:
+            return False, "võõras allergeen '" + m.group(0) + "'", None
     # värske puu- ja köögivili ei ole kunagi liitrites: "Nektar banaani 1l", "Mahl spinati, piparmündi 250ml"
     if ing["section"] == "puu" and (p.get("sunit") == "ml" or re.search(r"\d\s*(ml|cl|dl|l)\b", name, re.I)):
         return False, "jook, mitte värske vili", None

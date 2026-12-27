@@ -592,7 +592,7 @@ ing("seller", "Varsseller", "g", "puu", 16, 0.7,
 ing("oliivid", "Oliivid (kivideta)", "g", "kons", 140, 1,
     ["oliivid kivideta", "mustad oliivid", "rohelised oliivid"], [r"oliiv"],
     r"õli|pasta|tapenaad|määre|leib|sai\b|krõps|täidisega|täidetud|anšoov|küüslaugu|tšilli|chili|marinaad|segu|salat|"
-    r"pitsa|kreem|dip|kividega|kiviga|kivid\b|seep|kosmeet|majonees|provansaal",
+    r"pitsa|kreem|dip|kividega|kiviga|kurki|kurgi|kivid\b|seep|kosmeet|majonees|provansaal",
     (100, 1000), loose=False, drained=True)
 
 # ---------------------------------------------------------------- Uued klassikud ja retseptide 2. partii (7.11.2026)
@@ -604,7 +604,9 @@ ing("petersell", "Petersell (värske)", "g", "puu", 36, 3.0,
 ing("basiilik", "Basiilik (värske)", "g", "puu", 23, 3.2,
     ["basiilik", "värske basiilik"], [r"^(\S+\s+)?basiilik\b"],
     r"kuivatatud|kuiv\b|külm|külmutatud|pesto|õli|kaste|maitse|sool\b|vürts|kotanyi|santa maria|tomati|juust|"
-    r"mozzarella|seemne|tee\b|segu|leib|krõps|pasta|dip|kreem|siirup|jook|limonaad|äädik|hakitud|tofu|vahvl|sink",
+    r"mozzarella|seemne|tee\b|segu|leib|krõps|pasta|dip|kreem|siirup|jook|limonaad|äädik|hakitud|tofu|vahvl|sink|"
+    # First Price on Selveri maitseainepurk (kuivatatud), Joik on kosmeetika kinkekarp
+    r"first price|kinke|joik",
     (10, 300), loose=False, piece=25)
 ing("koriander", "Koriander (värske)", "g", "puu", 23, 2.1,
     ["koriander", "värske koriander"], [r"^(\S+\s+)?koriander\b"],
